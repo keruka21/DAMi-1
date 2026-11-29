@@ -1,32 +1,32 @@
-package ud06;
+package ud06Personal;
 
 import java.time.LocalDate;
 
 public class Personal {
+
     /* ATRIBUTOS */
     protected int id;
     protected String nombre;
     protected String apellido;
     protected LocalDate fechaNacimiento;
     protected double sueldo;
-    //'final' para que el nombre de la empresa no se pueda modificar
-    protected final String nombreEmpresa = "Suspenso S.A.";
+    private static final String NOMBRE_EMPRESA = "Suspenso S.L.";
 
     /* CONSTRUCTORES */
     public Personal() {
         this.id = 0;
         this.nombre = "";
         this.apellido = "";
-        this.fechaNacimiento = null;
+        this.fechaNacimiento = LocalDate.now();
         this.sueldo = 0.0;
     }
 
-    public Personal(int id, String n, String a, LocalDate f, double s) {
+    public Personal(int id, String nombre, String apellido, LocalDate fechaNacimiento, double sueldo) {
         this.id = id;
-        this.nombre = n;
-        this.apellido = a;
-        this.fechaNacimiento = f;
-        this.sueldo = s;
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.fechaNacimiento = fechaNacimiento;
+        this.sueldo = sueldo;
     }
 
     /* GETTERS Y SETTERS */
@@ -70,21 +70,26 @@ public class Personal {
         this.sueldo = sueldo;
     }
 
+    public static String getNombreEmpresa() {
+        return NOMBRE_EMPRESA;
+    }
+
     /* TO-STRING */
     @Override
     public String toString() {
-        return "Personal [id=" + id + ", nombre=" + nombre + ", apellido=" + apellido
-                + ", fechaNacimiento=" + fechaNacimiento + ", sueldo=" + sueldo
-                + ", nombreEmpresa=" + nombreEmpresa + "]";
+        return "ID: " + id
+                + " | Nombre: " + nombre + " " + apellido
+                + " | Fecha Nac.: " + fechaNacimiento
+                + " | Sueldo base: " + sueldo + " €"
+                + " | Empresa: " + NOMBRE_EMPRESA;
     }
 
     /* MÉTODOS */
     public void visualizar() {
         System.out.println("ID: " + this.id);
-        System.out.println("Nombre: " + this.nombre);
-        System.out.println("Apellido: " + this.apellido);
-        System.out.println("Fecha de Nacimiento: " + this.fechaNacimiento);
-        System.out.println("Sueldo: " + this.sueldo);
-        System.out.println("Empresa: " + this.nombreEmpresa);
+        System.out.println("Nombre: " + this.nombre + " " + this.apellido);
+        System.out.println("Fecha de nacimiento: " + this.fechaNacimiento);
+        System.out.println("Sueldo base: " + this.sueldo + " €");
+        System.out.println("Empresa: " + NOMBRE_EMPRESA);
     }
 }
