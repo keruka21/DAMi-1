@@ -10,9 +10,10 @@ public class Coche extends Vehiculo {
         this.descapotable = false;
     }
 
-    public Coche(String ma, String mo, String c, int a, double pr, boolean des) {
-        super(ma, mo, c, a, pr);
-        this.descapotable = des;
+    public Coche(String matricula, String marca, String modelo, int aniosAntiguedad,
+                 double precioAlquilerDia, boolean descapotable) {
+        super(matricula, marca, modelo, aniosAntiguedad, precioAlquilerDia);
+        this.descapotable = descapotable;
     }
 
     /* GETTERS Y SETTERS */
@@ -27,18 +28,19 @@ public class Coche extends Vehiculo {
     /* TO-STRING */
     @Override
     public String toString() {
-        return "Coche [descapotable=" + descapotable + ", matricula=" + matricula + ", modelo=" + modelo
-                + ", color=" + color + ", antiguedad=" + antiguedad + ", precioAlquiler=" + precioAlquiler + "]";
+        return "Coche [matricula=" + matricula + ", marca=" + marca + ", modelo=" + modelo
+                + ", color=" + color + ", aniosAntiguedad=" + aniosAntiguedad
+                + ", precioAlquilerDia=" + precioAlquilerDia + ", descapotable=" + descapotable + "]";
     }
 
-    /* MÉTODO */
+    /* MÉTODOS */
     @Override
     public void visualizar() {
         super.visualizar();
-        if (descapotable) {
-            System.out.println("El modelo es descapotable.");
+        if (this.descapotable) {
+            System.out.println("Descapotable: Sí");
         } else {
-            System.out.println("No es descapotable.");
+            System.out.println("Descapotable: No");
         }
     }
 }
