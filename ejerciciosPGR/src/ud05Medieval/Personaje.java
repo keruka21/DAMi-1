@@ -2,75 +2,72 @@ package ud05Medieval;
 
 public class Personaje {
 
-	/*ATRIBUTOS*/
-	protected String nombre;
-	protected int nivel;
-	protected int puntosVida;
-	
-	
-	/*CONSTRUCTORES*/
-	public Personaje() {
-		this.nombre="";
-		this.nivel=0;
-		this.puntosVida=0;	
-	}
-	
-	public Personaje(String no, int ni, int p) {
-		this.nombre=no;
-		this.nivel=ni;
-		this.puntosVida=p;	
-	}
-	
-	/*GETTERS Y SETTERS*/
+    /* ATRIBUTOS */
+    protected String nombre;
+    protected int nivel;
+    protected int puntosVida;
 
-	public String getNombre() {
-		return nombre;
-	}
+    /* CONSTRUCTORES */
+    public Personaje() {
+        this.nombre = "";
+        this.nivel = 0;
+        this.puntosVida = 0;
+    }
 
-	public void setNombre(String nombre) {
-		this.nombre = nombre;
-	}
+    public Personaje(String nombre, int nivel, int puntosVida) {
+        this.nombre = nombre;
+        this.nivel = nivel;
+        this.puntosVida = puntosVida;
+    }
 
-	public int getNivel() {
-		return nivel;
-	}
+    /* GETTERS Y SETTERS */
+    public String getNombre() {
+        return nombre;
+    }
 
-	public void setNivel(int nivel) {
-		this.nivel = nivel;
-	}
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
 
-	public int getPuntosVida() {
-		return puntosVida;
-	}
+    public int getNivel() {
+        return nivel;
+    }
 
-	public void setPuntosVida(int puntosVida) {
-		this.puntosVida = puntosVida;
-	}
+    public void setNivel(int nivel) {
+        this.nivel = nivel;
+    }
 
-	/*TOSTRING*/
+    public int getPuntosVida() {
+        return puntosVida;
+    }
 
-	@Override
-	public String toString() {
-		return "Personaje [nombre=" + nombre + ", nivel=" + nivel + ", puntosVida=" + puntosVida + "]";
-	}
-	
-	/*MÉTODOS*/
-	
-	public void presentarse(){
-		System.out.print("Me llamo: " +this.nombre);
-		System.out.print("Mi nivel: " +this.nivel);
-		System.out.print("Nivel de vida: " +this.puntosVida);	
-	}
-	
-	public void play(){
-		System.out.print("play");
-	}
-	
-	public int recibirDanio(int cantidadDanio) {
-		int danio= 0;
-		danio= puntosVida - cantidadDanio;
-		return danio;
-	}
+    public void setPuntosVida(int puntosVida) {
+        this.puntosVida = puntosVida;
+    }
+
+    /* TO-STRING */
+    @Override
+    public String toString() {
+        return "Personaje [nombre=" + nombre + ", nivel=" + nivel + ", puntosVida=" + puntosVida + "]";
+    }
+
+    /* MÉTODOS */
+    public void presentarse() {
+        System.out.println("Me llamo: " + this.nombre + " | Nivel: " + this.nivel + " | Vida: " + this.puntosVida);
+    }
+
+    public void play() {
+        System.out.println(this.nombre + " realiza su actividad en el reino.");
+    }
+
+    public int recibirDanio(int cantidad) {
+        if (cantidad > 0) {
+            this.puntosVida = this.puntosVida - cantidad;
+            if (this.puntosVida < 0) {
+                this.puntosVida = 0;
+            }
+        }
+        System.out.println(this.nombre + " recibe " + cantidad + " de daño. Vida restante: " + this.puntosVida);
+        return this.puntosVida;
+    }
 }
-
-
