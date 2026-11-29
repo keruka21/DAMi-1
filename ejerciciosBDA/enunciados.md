@@ -154,4 +154,69 @@ Furthermore, ensure that if a player is deleted from the `Players` table, all go
 
 #### Equipos
 
-| ID_EQU | NOMBRE
+| ID_EQU | NOMBRE | ESTADIO | AFORO | ANO_FUNDACION | CIUDAD |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Retortillo | Los pinares | 1200 | 1960 | Retortillo |
+| 2 | Villa F.C. | San Isidro | 3500 | 1970 | Villa |
+| 3 | Athletic Formeñosa | La Huerta | 350 | 1963 | Formeñosa |
+| 4 | Valdeajos | Municipal de valdeajos | 2100 | 1962 | Valdeajos |
+
+#### Jugadores
+
+| ID_JUGADOR | NOMBRE | FECHA_NAC | ID_EQUIPO |
+| :--- | :--- | :--- | :--- |
+| 1 | Alberto | 12/03/1985 | 1 |
+| 2 | Diego | 13/04/1990 | 1 |
+| 3 | José | 02/02/1991 | 1 |
+| 4 | Díez Crespo | 01/05/1987 | 1 |
+| 5 | Avellaneda | 25/02/1990 | 1 |
+| 6 | Julianillo | 30/05/1996 | 1 |
+| 7 | Redondela | 18/11/1993 | 1 |
+| 8 | Casero | 03/12/1994 | 1 |
+| 9 | Quirós | 17/11/1995 | 1 |
+| 10 | Fonseca | 18/03/1991 | 1 |
+| 11 | Lucín | 12/07/1993 | 1 |
+| 12 | Pacheco | 12/11/1995 | 2 |
+| 13 | Pablillo | 02/01/1998 | 2 |
+| 14 | Sandrelli | 08/07/1999 | 2 |
+| 15 | Caramiñán | 12/03/1995 | 2 |
+| 16 | Sondíez | 31/01/2000 | 2 |
+| 17 | Carrasco | 19/09/1996 | 2 |
+| 18 | Rodríguez | 07/06/1995 | 2 |
+| 19 | Mercena | 28/11/1996 | 2 |
+| 20 | Frasco | 12/07/1997 | 2 |
+| 21 | Carmona | 31/05/2000 | 2 |
+| 22 | Velazquez | 02/12/1993 | 2 |
+
+#### Partidos
+
+| ID_EQUIPO_CASA | ID_EQUIPO_FUERA | FECHA | GOLES_CASA | GOLES_FUERA | OBSERVACIONES |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | 2 | 10/05/2018 | 1 | 2 | Se aplazó al día siguiente |
+| 1 | 3 | 17/05/2018 | 2 | 0 | |
+| 2 | 4 | 17/05/2018 | 4 | 2 | |
+| 3 | 2 | 25/05/2018 | 0 | 2 | |
+| 3 | 4 | 10/05/2018 | 0 | 0 | |
+| 4 | 1 | 25/05/2018 | 2 | 2 | |
+
+#### Goles
+
+| ID_EQUIPO_CASA | ID_EQUIPO_FUERA | MINUTO | DESCRIPCION | ID_JUGADOR |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | 2 | 9 | Golazo de cabeza | 1 |
+| 1 | 2 | 60 | Carambola | 16 |
+| 1 | 2 | 87 | Zurdazo impresionantes | 12 |
+| 1 | 3 | 28 | De penalti | 1 |
+| 1 | 3 | 57 | De falta | 1 |
+| 2 | 4 | 17 | Gran combinación | 12 |
+| 2 | 4 | 21 | De falta | 12 |
+| 2 | 4 | 75 | Desde el medio campo | 34 |
+| 2 | 4 | 78 | Centro chut | 35 |
+| 2 | 4 | 82 | De penalti | 14 |
+| 2 | 4 | 89 | De penalti | 12 |
+| 4 | 1 | 67 | En propia puerta | 34 |
+| 4 | 1 | 68 | Regate impresionante y marca | 36 |
+| 3 | 2 | 27 | De falta | 12 |
+| 4 | 1 | 83 | Cabezazo desde el borde del area pequeña | 1 |
+| 4 | 1 | 88 | De penalti | 1 |
+| 3 | 2 | 78 | De cabeza | 16 |
