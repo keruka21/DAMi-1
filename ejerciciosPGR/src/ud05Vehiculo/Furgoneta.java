@@ -1,10 +1,9 @@
 package ud05Vehiculo;
 
-public class Furgoneta extends Vehiculo implements Comparable<Furgoneta> {
+public class Furgoneta extends Vehiculo {
     /* ATRIBUTOS */
     private double alto;
     private double tara;
-    //static furgonetas empiezan con 500 kg y se puede modificar para todas
     private static double cargaMaxima = 500.0;
 
     /* CONSTRUCTORES */
@@ -46,31 +45,17 @@ public class Furgoneta extends Vehiculo implements Comparable<Furgoneta> {
         cargaMaxima = nuevaCarga;
     }
 
-    /* COMPARABLE (ordenación natural por tara de menor a mayor) */
-    @Override
-    public int compareTo(Furgoneta otra) {
-        return Double.compare(this.tara, otra.tara);
-    }
-
-    public int compararPorTara(Furgoneta otra) {
-        return Double.compare(this.tara, otra.tara);
-    }
-
-    /* TO-STRING */
+    /* TO-STRING Y VISUALIZAR */
     @Override
     public String toString() {
-        return "Furgoneta [matricula=" + matricula + ", marca=" + marca + ", modelo=" + modelo
-                + ", color=" + color + ", aniosAntiguedad=" + aniosAntiguedad
-                + ", precioAlquilerDia=" + precioAlquilerDia + ", alto=" + alto
-                + ", tara=" + tara + ", cargaMaxima=" + cargaMaxima + "]";
+        return "[FURGONETA] " + super.toString()
+                + " | Alto: " + alto + " m"
+                + " | Tara: " + tara + " kg"
+                + " | Carga máx.: " + cargaMaxima + " kg";
     }
 
-    /* MÉTODOS */
     @Override
     public void visualizar() {
-        super.visualizar();
-        System.out.println("Alto (m): " + this.alto);
-        System.out.println("Tara (kg): " + this.tara);
-        System.out.println("Carga máxima (kg): " + cargaMaxima);
+        System.out.println(this.toString());
     }
 }
