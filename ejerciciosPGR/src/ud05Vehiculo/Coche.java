@@ -25,22 +25,22 @@ public class Coche extends Vehiculo {
         this.descapotable = descapotable;
     }
 
-    /* TO-STRING */
-    @Override
+    /* TO-STRING Y VISUALIZAR */
+   @Override
     public String toString() {
-        return "Coche [matricula=" + matricula + ", marca=" + marca + ", modelo=" + modelo
-                + ", color=" + color + ", aniosAntiguedad=" + aniosAntiguedad
-                + ", precioAlquilerDia=" + precioAlquilerDia + ", descapotable=" + descapotable + "]";
+        String textoDescapotable;
+
+        if (descapotable) {
+            textoDescapotable = "Sí";
+        } else {
+            textoDescapotable = "No";
+        }
+
+        return "[COCHE] " + super.toString() + " | Descapotable: " + textoDescapotable;
     }
 
-    /* MÉTODOS */
     @Override
     public void visualizar() {
-        super.visualizar();
-        if (this.descapotable) {
-            System.out.println("Descapotable: Sí");
-        } else {
-            System.out.println("Descapotable: No");
-        }
+        System.out.println(this.toString());
     }
 }
