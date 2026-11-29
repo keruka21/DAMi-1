@@ -1,11 +1,10 @@
 package ud05Vehiculo;
 
-public class Vehiculo implements Comparable<Vehiculo> {
+public class Vehiculo {
     /* ATRIBUTOS */
     protected String matricula;
     protected String marca;
     protected String modelo;
-    //final porque los vehículos serán negros
     protected final String color = "Negro";
     protected int aniosAntiguedad;
     protected double precioAlquilerDia;
@@ -72,27 +71,18 @@ public class Vehiculo implements Comparable<Vehiculo> {
         this.precioAlquilerDia = precioAlquilerDia;
     }
 
-    /* COMPARABLE (ordenación natural por matrícula) */
-    @Override
-    public int compareTo(Vehiculo otro) {
-        return this.matricula.compareToIgnoreCase(otro.matricula);
-    }
-
-    /* TO-STRING */
+    /* TO-STRING Y VISUALIZAR */
     @Override
     public String toString() {
-        return "Vehiculo [matricula=" + matricula + ", marca=" + marca + ", modelo=" + modelo
-                + ", color=" + color + ", aniosAntiguedad=" + aniosAntiguedad
-                + ", precioAlquilerDia=" + precioAlquilerDia + "]";
+        return "Matrícula: " + matricula
+                + " | Marca: " + marca
+                + " | Modelo: " + modelo
+                + " | Color: " + color
+                + " | Antigüedad: " + aniosAntiguedad + " años"
+                + " | Precio/día: " + precioAlquilerDia + " €";
     }
 
-    /* MÉTODOS */
     public void visualizar() {
-        System.out.println("Matrícula: " + this.matricula);
-        System.out.println("Marca: " + this.marca);
-        System.out.println("Modelo: " + this.modelo);
-        System.out.println("Color: " + this.color);
-        System.out.println("Años de antigüedad: " + this.aniosAntiguedad);
-        System.out.println("Precio alquiler/día: " + this.precioAlquilerDia);
+        System.out.println(this.toString());
     }
 }
