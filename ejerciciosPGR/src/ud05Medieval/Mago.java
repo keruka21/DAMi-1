@@ -1,55 +1,73 @@
 package ud05Medieval;
 
 public class Mago extends Personaje {
-    /*ATRIBUTOS*/
-	private int hechizos;
-    private String tipoAtaque;
-    
-    /*CONSTRUCTORES*/
-    public Mago(String nombre, int nivel, int puntosVida, int hechizos, String ataque) {
+
+    public enum TipoAtaque {
+        FUEGO, HIELO
+    }
+
+    /* ATRIBUTOS */
+    private int hechizos;
+    private TipoAtaque ataque;
+
+    /* CONSTRUCTORES */
+    public Mago() {
+        super();
+        this.hechizos = 0;
+        this.ataque = TipoAtaque.FUEGO;
+    }
+
+    public Mago(String nombre, int nivel, int puntosVida, int hechizos, TipoAtaque ataque) {
         super(nombre, nivel, puntosVida);
         this.hechizos = hechizos;
-        this.tipoAtaque = ataque;
+        this.ataque = ataque;
     }
-    
-    /*GETTERS Y SETTERS*/
+
+    /* GETTERS Y SETTERS */
     public int getHechizos() {
-		return hechizos;
-	}
+        return hechizos;
+    }
 
-	public void setHechizos(int hechizos) {
-		this.hechizos = hechizos;
-	}
+    public void setHechizos(int hechizos) {
+        this.hechizos = hechizos;
+    }
 
-	public String getTipoAtaque() {
-		return tipoAtaque;
-	}
+    public TipoAtaque getAtaque() {
+        return ataque;
+    }
 
-	public void setTipoAtaque(String tipoAtaque) {
-		this.tipoAtaque = tipoAtaque;
-	}
-	
-	/*MÉTODOS*/
+    public void setAtaque(TipoAtaque ataque) {
+        this.ataque = ataque;
+    }
 
+    /* TO-STRING */
+    @Override
+    public String toString() {
+        return "Mago [nombre=" + nombre + ", nivel=" + nivel + ", puntosVida=" + puntosVida
+                + ", hechizos=" + hechizos + ", ataque=" + ataque + "]";
+    }
+
+    /* MÉTODOS */
     public void meditar(int cantidad) {
         if (cantidad > 0) {
-            hechizos += cantidad;
-            System.out.println(nombre + " medita y recupera " + cantidad + " hechizos. Total hechizos: " + hechizos);
+            this.hechizos = this.hechizos + cantidad;
+            System.out.println(this.nombre + " medita y recupera " + cantidad + " hechizos. Total hechizos: " + this.hechizos);
         }
     }
 
-	public void play() {
-        if (hechizos >= 10) {
-            hechizos--;
-            System.out.println(nombre + " lanza un hechizo de " + tipoAtaque + ". Hechizos restantes: " + hechizos);
+    @Override
+    public void play() {
+        if (this.hechizos >= 10) {
+            this.hechizos = this.hechizos - 1;
+            System.out.println(this.nombre + " lanza un hechizo de " + this.ataque + ". Hechizos restantes: " + this.hechizos);
         } else {
-            System.out.println(nombre + " no tiene suficientes hechizos (tiene " + hechizos + ") y debe meditar para recuperarlos.");
+            System.out.println(this.nombre + " se ha quedado sin suficientes hechizos (tiene " + this.hechizos + ") y debe meditar para recuperarlos.");
         }
     }
 
+    @Override
     public void presentarse() {
         super.presentarse();
-        System.out.println("   -> Tipo: Mago | Hechizos: " + hechizos + " | Ataque elemental: " + tipoAtaque);
+        System.out.println("   -> Tipo: Mago | Hechizos: " + this.hechizos + " | Ataque: " + this.ataque);
     }
-    
 }
