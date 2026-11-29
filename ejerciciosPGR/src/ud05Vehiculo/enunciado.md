@@ -22,6 +22,7 @@ De las furgonetas nos interesa saber además:
 - Carga: peso máximo de carga, por razones internas de la agencia todas las furgonetas tienen la misma carga que es de 500 kg
 
 a) Crea las clases Vehiculo, Coche y Furgoneta tal y como se ha especificado.
+
 b) El programa gestionará un menú como este:
 
   1. Introducir un nuevo vehículo (antes de pedir los datos se preguntará si se va a introducir un coche o
