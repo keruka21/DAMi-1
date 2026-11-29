@@ -1,8 +1,9 @@
-package ud06;
+package ud06Personal;
 
 import java.time.LocalDate;
 
 public class Empleado extends Personal {
+
     /* ATRIBUTOS */
     private String departamento;
 
@@ -12,9 +13,10 @@ public class Empleado extends Personal {
         this.departamento = "";
     }
 
-    public Empleado(int id, String n, String a, LocalDate f, double s, String d) {
-        super(id, n, a, f, s);
-        this.departamento = d;
+    public Empleado(int id, String nombre, String apellido, LocalDate fechaNacimiento,
+                    double sueldo, String departamento) {
+        super(id, nombre, apellido, fechaNacimiento, sueldo);
+        this.departamento = departamento;
     }
 
     /* GETTERS Y SETTERS */
@@ -29,15 +31,19 @@ public class Empleado extends Personal {
     /* TO-STRING */
     @Override
     public String toString() {
-        return "Empleado [departamento=" + departamento + ", id=" + id + ", nombre=" + nombre
-                + ", apellido=" + apellido + ", fechaNacimiento=" + fechaNacimiento
-                + ", sueldo=" + sueldo + ", nombreEmpresa=" + nombreEmpresa + "]";
+        return "[EMPLEADO] ID: " + id
+                + " | Nombre: " + nombre + " " + apellido
+                + " | Fecha Nac.: " + fechaNacimiento
+                + " | Sueldo base: " + sueldo + " €"
+                + " | Departamento: " + departamento
+                + " | Empresa: " + getNombreEmpresa();
     }
 
     /* MÉTODOS */
     @Override
     public void visualizar() {
         super.visualizar();
+        System.out.println("Puesto: Empleado");
         System.out.println("Departamento: " + this.departamento);
     }
 }
