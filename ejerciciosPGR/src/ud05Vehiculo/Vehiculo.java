@@ -1,28 +1,30 @@
 package ud05Vehiculo;
 
-public class Vehiculo {
+public class Vehiculo implements Comparable<Vehiculo> {
     /* ATRIBUTOS */
     protected String matricula;
+    protected String marca;
     protected String modelo;
-    protected String color;
-    protected int antiguedad;
-    protected double precioAlquiler;
+    //final porque los vehículos serán negros
+    protected final String color = "Negro";
+    protected int aniosAntiguedad;
+    protected double precioAlquilerDia;
 
     /* CONSTRUCTORES */
     public Vehiculo() {
         this.matricula = "";
+        this.marca = "";
         this.modelo = "";
-        this.color = "";
-        this.antiguedad = 0;
-        this.precioAlquiler = 0;
+        this.aniosAntiguedad = 0;
+        this.precioAlquilerDia = 0.0;
     }
 
-    public Vehiculo(String ma, String mo, String c, int a, double pr) {
-        this.matricula = ma;
-        this.modelo = mo;
-        this.color = c;
-        this.antiguedad = a;
-        this.precioAlquiler = pr;
+    public Vehiculo(String matricula, String marca, String modelo, int aniosAntiguedad, double precioAlquilerDia) {
+        this.matricula = matricula;
+        this.marca = marca;
+        this.modelo = modelo;
+        this.aniosAntiguedad = aniosAntiguedad;
+        this.precioAlquilerDia = precioAlquilerDia;
     }
 
     /* GETTERS Y SETTERS */
@@ -32,6 +34,14 @@ public class Vehiculo {
 
     public void setMatricula(String matricula) {
         this.matricula = matricula;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
     }
 
     public String getModelo() {
@@ -46,39 +56,43 @@ public class Vehiculo {
         return color;
     }
 
-    public void setColor(String color) {
-        this.color = color;
+    public int getAniosAntiguedad() {
+        return aniosAntiguedad;
     }
 
-    public int getAntiguedad() {
-        return antiguedad;
+    public void setAniosAntiguedad(int aniosAntiguedad) {
+        this.aniosAntiguedad = aniosAntiguedad;
     }
 
-    public void setAntiguedad(int antiguedad) {
-        this.antiguedad = antiguedad;
+    public double getPrecioAlquilerDia() {
+        return precioAlquilerDia;
     }
 
-    public double getPrecioAlquiler() {
-        return precioAlquiler;
+    public void setPrecioAlquilerDia(double precioAlquilerDia) {
+        this.precioAlquilerDia = precioAlquilerDia;
     }
 
-    public void setPrecioAlquiler(double precioAlquiler) {
-        this.precioAlquiler = precioAlquiler;
+    /* COMPARABLE (ordenación natural por matrícula) */
+    @Override
+    public int compareTo(Vehiculo otro) {
+        return this.matricula.compareToIgnoreCase(otro.matricula);
     }
 
     /* TO-STRING */
     @Override
     public String toString() {
-        return "Vehiculo [matricula=" + matricula + ", modelo=" + modelo + ", color=" + color
-                + ", antiguedad=" + antiguedad + ", precioAlquiler=" + precioAlquiler + "]";
+        return "Vehiculo [matricula=" + matricula + ", marca=" + marca + ", modelo=" + modelo
+                + ", color=" + color + ", aniosAntiguedad=" + aniosAntiguedad
+                + ", precioAlquilerDia=" + precioAlquilerDia + "]";
     }
 
-    /* MÉTODO */
+    /* MÉTODOS */
     public void visualizar() {
-        System.out.println("La matrícula es: " + this.matricula);
-        System.out.println("El modelo es: " + this.modelo);
-        System.out.println("El color es: " + this.color);
-        System.out.println("La antigüedad es: " + this.antiguedad);
-        System.out.println("El precio de alquiler es: " + this.precioAlquiler);
+        System.out.println("Matrícula: " + this.matricula);
+        System.out.println("Marca: " + this.marca);
+        System.out.println("Modelo: " + this.modelo);
+        System.out.println("Color: " + this.color);
+        System.out.println("Años de antigüedad: " + this.aniosAntiguedad);
+        System.out.println("Precio alquiler/día: " + this.precioAlquilerDia);
     }
 }
