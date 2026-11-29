@@ -34,4 +34,4 @@ b) El programa gestionará un menú como este:
   7. Ordenar el listado de furgonetas por tara y mostrarlo (utilizando la interfaz Comparable). 
   8. Listar todos los vehículos ordenados por matrícula. 
   9. Introducir una matrícula y borrar dicho vehículo.
-10. Salir.
+  10. Salir.
