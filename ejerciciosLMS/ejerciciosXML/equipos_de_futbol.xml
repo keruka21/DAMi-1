@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<equipos>
+	<equipo>
+		<nombre>Ánguilas</nombre>
+		<ciudad>Madrid</ciudad>
+		<entrenador></entrenador>
+		<jugadores>
+			<jugador posicion="portero">
+				<nombre>MeMEMEMEME</nombre>
+				<nacionalidad>Española</nacionalidad>
+			</jugador>
+			<jugador posicion="defensa">
+				<nombre>MIMmimij</nombre>
+				<nacionalidad>Nicaragüense</nacionalidad>
+			</jugador>
+		</jugadores>
+	</equipo>
+	<equipo>
+		<nombre>Ornitorrinco</nombre>
+		<ciudad>Bilbao</ciudad>
+		<entrenador></entrenador>
+		<jugadores>
+			<jugador posicion="medio">
+				<nombre>llskdjf</nombre>
+				<nacionalidad>Alemana</nacionalidad>
+			</jugador>
+			<jugador posicion="delantero">
+				<nombre>jioerfrejjref</nombre>
+				<nacionalidad>Marciana</nacionalidad>
+			</jugador>
+		</jugadores>
+	</equipo>
+</equipos>

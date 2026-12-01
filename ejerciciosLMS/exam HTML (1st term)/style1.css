@@ -1,0 +1,164 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Verdana, sans-serif;
+	font-size: 16px;
+	margin: 0;
+	padding: 0;
+	background-color: #f2f2f2;
+}
+
+main {
+	width: 90%;
+	margin: 0 auto;
+	padding-bottom: 40px;
+}
+
+section {
+	margin: 2rem auto;
+}
+
+h1 {
+	color: #e40303;
+	text-align: center;
+}
+
+h2 {
+	color: #ff8c00;
+	margin-top: 30px;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	text-align: center;
+}
+
+th, td {
+	border: 1px solid #ffffff;
+	padding: 8px;
+	vertical-align: middle;
+	text-align: center;
+}
+
+.link-sin-subrayar {
+	text-decoration: none;
+	display: inline-block;
+	text-align: center;
+}
+
+.flex-c {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+}
+
+.img-identidad {
+	width: 100px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+/* Colores */
+.red {
+	background-color: #ff0000;
+	color: #ffffff;
+}
+
+.orange {
+	background-color: #ff8c00;
+}
+
+.yellow {
+	background-color: #ffed00;
+}
+
+.green {
+	background-color: #008026;
+}
+
+.blue {
+	background-color: #004dff;
+}
+
+.purple {
+	background-color: #750787;
+}
+
+.white {
+	color: #ffffff;
+}
+
+.black {
+	color: #000000;
+}
+
+.red-c {
+	color: #e40303;
+}
+
+.orange-c {
+	color: #ff8c00;
+}
+
+.yellow-c {
+	color: #ffed00;
+}
+
+.green-c {
+	color: #008026;
+}
+
+.blue-c {
+	color: #004dff;
+}
+
+/* Formulario */
+form {
+	background-color: #ffffff;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	text-align: left;
+	padding: 20px;
+	border-radius: 10px;
+	gap: 10px;
+}
+
+label {
+	font-weight: bold;
+}
+
+.input-nombre {
+	width: 100%;
+	background-color: #ffff99;
+	border: 1px solid #008026;
+	color: #008026;
+	border-radius: 5px;
+	padding: 8px;
+	font-size: 15px;
+}
+
+.opcion {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.opcion-label {
+	font-weight: normal;
+}
+
+button {
+	width: auto;
+	padding: 8px 16px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	font-size: 15px;
+}

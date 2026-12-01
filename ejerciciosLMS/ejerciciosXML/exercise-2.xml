@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<offer>
+  <condition>price &lt; 50 &amp; stock &gt; 0</condition>
+  <note>Discount of &quot; 10%&quot; applied</note>
+</offer>
+

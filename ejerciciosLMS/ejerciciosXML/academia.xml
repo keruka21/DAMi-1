@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<academia>
+	<nombre>Code Academy</nombre>
+	<CIF>1234</CIF>
+	<direccion>Nonsense street 6</direccion>
+	<telefono>555 555 555</telefono>
+	<correo-electronico>code.academy@email.com</correo-electronico>
+	<sitio-web>code-academy.com</sitio-web>
+	<año-fundacion>2026</año-fundacion>
+	<numero-aulas>2</numero-aulas>
+	<cursos>
+		<curso id="LMS">
+			<nombre>Markup Languages</nombre>
+			<descripcion>HTML &amp; CSS</descripcion>
+			<categoria>Coding</categoria>
+			<nivel>easy</nivel>
+			<duracion>9 months</duracion>
+			<fecha-inicio>01/September/2026</fecha-inicio>
+			<fecha-finalizacion>01/May/2027</fecha-finalizacion>
+			<precio>0 €</precio>
+			<modalidad>online</modalidad>
+			<numero-maximo-alumnos>25</numero-maximo-alumnos>
+			<profesor-responsable>Jon Jon</profesor-responsable>
+			<modulos>
+				<modulo codigo="HTML">
+					<nombre>HTML5</nombre>
+					<descripcion>Learn the basics of HTML code.</descripcion>
+					<numero-horas>300</numero-horas>
+					<lista-contenidos>
+						<contenido>Tags</contenido>
+						<contenido>Attributes</contenido>
+						<contenido>Semantic HTML</contenido>
+					</lista-contenidos>
+				</modulo>
+				<modulo codigo="CSS">
+					<nombre>Stylesheets</nombre>
+					<descripcion>Learn how to give your HTML code style.</descripcion>
+					<numero-horas>300</numero-horas>
+					<lista-contenidos>
+						<contenido>Selectors</contenido>
+						<contenido>Properties</contenido>
+						<contenido>Values</contenido>
+					</lista-contenidos>
+				</modulo>
+				<modulo codigo="JS">
+					<nombre>JavaScript</nombre>
+					<descripcion>Learn the basics of JavaScript programming.</descripcion>
+					<numero-horas>300</numero-horas>
+					<lista-contenidos>
+						<contenido>Variables and Types</contenido>
+						<contenido>Functions</contenido>
+						<contenido>DOM Manipulation</contenido>
+					</lista-contenidos>
+				</modulo>
+			</modulos>
+		</curso>
+		<curso id="PY">
+			<nombre>Python Programming</nombre>
+			<descripcion>Learn Python from scratch to build real applications.</descripcion>
+			<categoria>Coding</categoria>
+			<nivel>medium</nivel>
+			<duracion>12 months</duracion>
+			<fecha-inicio>01/January/2027</fecha-inicio>
+			<fecha-finalizacion>01/January/2028</fecha-finalizacion>
+			<precio>500 €</precio>
+			<modalidad>online</modalidad>
+			<numero-maximo-alumnos>30</numero-maximo-alumnos>
+			<profesor-responsable>Ana García</profesor-responsable>
+			<modulos>
+				<modulo codigo="PY-B">
+					<nombre>Python Basics</nombre>
+					<descripcion>Core syntax, data types and control flow.</descripcion>
+					<numero-horas>250</numero-horas>
+					<lista-contenidos>
+						<contenido>Variables and Data Types</contenido>
+						<contenido>Control Flow</contenido>
+						<contenido>Functions</contenido>
+					</lista-contenidos>
+				</modulo>
+				<modulo codigo="PY-DS">
+					<nombre>Data Structures</nombre>
+					<descripcion>Lists, dictionaries, sets and tuples in practice.</descripcion>
+					<numero-horas>250</numero-horas>
+					<lista-contenidos>
+						<contenido>Lists and Tuples</contenido>
+						<contenido>Dictionaries and Sets</contenido>
+						<contenido>File Handling</contenido>
+					</lista-contenidos>
+				</modulo>
+				<modulo codigo="PY-W">
+					<nombre>Web with Python</nombre>
+					<descripcion>Build web applications using Flask.</descripcion>
+					<numero-horas>250</numero-horas>
+					<lista-contenidos>
+						<contenido>Flask Fundamentals</contenido>
+						<contenido>Templates and Forms</contenido>
+						<contenido>Databases with SQLAlchemy</contenido>
+					</lista-contenidos>
+				</modulo>
+			</modulos>
+		</curso>
+		<curso id="DS">
+			<nombre>Data Science</nombre>
+			<descripcion>Master data analysis, statistics and machine learning.</descripcion>
+			<categoria>Data</categoria>
+			<nivel>advanced</nivel>
+			<duracion>18 months</duracion>
+			<fecha-inicio>01/March/2027</fecha-inicio>
+			<fecha-finalizacion>01/September/2028</fecha-finalizacion>
+			<precio>800 €</precio>
+			<modalidad>presencial</modalidad>
+			<numero-maximo-alumnos>20</numero-maximo-alumnos>
+			<profesor-responsable>Carlos López</profesor-responsable>
+			<modulos>
+				<modulo codigo="DS-STAT">
+					<nombre>Statistics</nombre>
+					<descripcion>Descriptive and inferential statistics with Python.</descripcion>
+					<numero-horas>300</numero-horas>
+					<lista-contenidos>
+						<contenido>Descriptive Statistics</contenido>
+						<contenido>Probability Distributions</contenido>
+						<contenido>Hypothesis Testing</contenido>
+					</lista-contenidos>
+				</modulo>
+				<modulo codigo="DS-ML">
+					<nombre>Machine Learning</nombre>
+					<descripcion>Supervised and unsupervised learning algorithms.</descripcion>
+					<numero-horas>350</numero-horas>
+					<lista-contenidos>
+						<contenido>Regression Models</contenido>
+						<contenido>Classification</contenido>
+						<contenido>Clustering</contenido>
+					</lista-contenidos>
+				</modulo>
+				<modulo codigo="DS-VIZ">
+					<nombre>Data Visualization</nombre>
+					<descripcion>Create compelling visualizations with Matplotlib and Seaborn.</descripcion>
+					<numero-horas>250</numero-horas>
+					<lista-contenidos>
+						<contenido>Matplotlib Basics</contenido>
+						<contenido>Seaborn and Statistical Plots</contenido>
+						<contenido>Interactive Dashboards</contenido>
+					</lista-contenidos>
+				</modulo>
+			</modulos>
+		</curso>
+	</cursos>
+
+	<profesores>
+		<profesor id="P001">
+			<nombre>Jon</nombre>
+			<apellidos>Jon</apellidos>
+			<DNI>12345678A</DNI>
+			<fecha-nacimiento>15/03/1985</fecha-nacimiento>
+			<correo-electronico>jon.jon@code-academy.com</correo-electronico>
+			<telefono>555 111 222</telefono>
+			<especialidad>Front-end Development</especialidad>
+			<experiencia>10 years</experiencia>
+			<tecnologia-dominada>HTML</tecnologia-dominada>
+			<tecnologia-dominada>CSS</tecnologia-dominada>
+			<tecnologia-dominada>JavaScript</tecnologia-dominada>
+		</profesor>
+		<profesor id="P002">
+			<nombre>Ana</nombre>
+			<apellidos>García</apellidos>
+			<DNI>87654321B</DNI>
+			<fecha-nacimiento>22/07/1990</fecha-nacimiento>
+			<correo-electronico>ana.garcia@code-academy.com</correo-electronico>
+			<telefono>555 333 444</telefono>
+			<especialidad>Back-end Development</especialidad>
+			<experiencia>8 years</experiencia>
+			<tecnologia-dominada>Python</tecnologia-dominada>
+			<tecnologia-dominada>Flask</tecnologia-dominada>
+			<tecnologia-dominada>Django</tecnologia-dominada>
+		</profesor>
+		<profesor id="P003">
+			<nombre>Carlos</nombre>
+			<apellidos>López</apellidos>
+			<DNI>11223344C</DNI>
+			<fecha-nacimiento>08/11/1982</fecha-nacimiento>
+			<correo-electronico>carlos.lopez@code-academy.com</correo-electronico>
+			<telefono>555 555 666</telefono>
+			<especialidad>Data Science</especialidad>
+			<experiencia>12 years</experiencia>
+			<tecnologia-dominada>Python</tecnologia-dominada>
+			<tecnologia-dominada>TensorFlow</tecnologia-dominada>
+			<tecnologia-dominada>SQL</tecnologia-dominada>
+		</profesor>
+	</profesores>
+
+	<alumnos>
+		<alumno id="A001">
+			<nombre>María</nombre>
+			<apellidos>Sánchez</apellidos>
+			<DNI>11111111D</DNI>
+			<fecha-nacimiento>10/05/2000</fecha-nacimiento>
+			<direccion>Calle Mayor 12, Madrid</direccion>
+			<correo-electronico>maria.sanchez@email.com</correo-electronico>
+			<telefono>600 111 001</telefono>
+			<fecha-alta>01/09/2026</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E001">
+				<nombre-actividad>HTML5 - Final Project</nombre-actividad>
+				<fecha>15/12/2026</fecha>
+				<calificacion>9</calificacion>
+				<observaciones>Excelent work on semantic structure.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E002">
+				<nombre-actividad>CSS - Responsive Design</nombre-actividad>
+				<fecha>10/02/2027</fecha>
+				<calificacion>8</calificacion>
+				<observaciones>Good media query usage.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A002">
+			<nombre>Javier</nombre>
+			<apellidos>Martínez</apellidos>
+			<DNI>22222222E</DNI>
+			<fecha-nacimiento>03/08/1998</fecha-nacimiento>
+			<direccion>Avenida de la Paz 45, Barcelona</direccion>
+			<correo-electronico>javier.martinez@email.com</correo-electronico>
+			<telefono>600 222 002</telefono>
+			<fecha-alta>01/09/2026</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E003">
+				<nombre-actividad>HTML5 - Final Project</nombre-actividad>
+				<fecha>15/12/2026</fecha>
+				<calificacion>7</calificacion>
+				<observaciones>Needs improvement on accessibility.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E004">
+				<nombre-actividad>CSS - Responsive Design</nombre-actividad>
+				<fecha>10/02/2027</fecha>
+				<calificacion>6</calificacion>
+				<observaciones>Adequate, more practice needed.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A003">
+			<nombre>Lucía</nombre>
+			<apellidos>Rodríguez</apellidos>
+			<DNI>33333333F</DNI>
+			<fecha-nacimiento>17/01/2001</fecha-nacimiento>
+			<direccion>Calle del Sol 8, Valencia</direccion>
+			<correo-electronico>lucia.rodriguez@email.com</correo-electronico>
+			<telefono>600 333 003</telefono>
+			<fecha-alta>01/09/2026</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E005">
+				<nombre-actividad>HTML5 - Final Project</nombre-actividad>
+				<fecha>15/12/2026</fecha>
+				<calificacion>10</calificacion>
+				<observaciones>Outstanding project, best in class.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E006">
+				<nombre-actividad>CSS - Responsive Design</nombre-actividad>
+				<fecha>10/02/2027</fecha>
+				<calificacion>9</calificacion>
+				<observaciones>Creative use of flexbox.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A004">
+			<nombre>Diego</nombre>
+			<apellidos>Hernández</apellidos>
+			<DNI>44444444G</DNI>
+			<fecha-nacimiento>25/11/1999</fecha-nacimiento>
+			<direccion>Paseo de la Ribera 3, Sevilla</direccion>
+			<correo-electronico>diego.hernandez@email.com</correo-electronico>
+			<telefono>600 444 004</telefono>
+			<fecha-alta>01/01/2027</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E007">
+				<nombre-actividad>Python Basics - Exercise 1</nombre-actividad>
+				<fecha>20/02/2027</fecha>
+				<calificacion>8</calificacion>
+				<observaciones>Solid understanding of loops.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E008">
+				<nombre-actividad>Python Basics - Exercise 2</nombre-actividad>
+				<fecha>15/03/2027</fecha>
+				<calificacion>7</calificacion>
+				<observaciones>Good progress on functions.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A005">
+			<nombre>Elena</nombre>
+			<apellidos>Pérez</apellidos>
+			<DNI>55555555H</DNI>
+			<fecha-nacimiento>09/06/1997</fecha-nacimiento>
+			<direccion>Calle Larga 21, Bilbao</direccion>
+			<correo-electronico>elena.perez@email.com</correo-electronico>
+			<telefono>600 555 005</telefono>
+			<fecha-alta>01/01/2027</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E009">
+				<nombre-actividad>Python Basics - Exercise 1</nombre-actividad>
+				<fecha>20/02/2027</fecha>
+				<calificacion>9</calificacion>
+				<observaciones>Very clean code style.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E010">
+				<nombre-actividad>Python Basics - Exercise 2</nombre-actividad>
+				<fecha>15/03/2027</fecha>
+				<calificacion>8</calificacion>
+				<observaciones>Strong grasp of OOP basics.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A006">
+			<nombre>Pablo</nombre>
+			<apellidos>Gómez</apellidos>
+			<DNI>66666666I</DNI>
+			<fecha-nacimiento>30/04/1995</fecha-nacimiento>
+			<direccion>Calle Nueva 15, Zaragoza</direccion>
+			<correo-electronico>pablo.gomez@email.com</correo-electronico>
+			<telefono>600 666 006</telefono>
+			<fecha-alta>01/03/2027</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E011">
+				<nombre-actividad>Statistics - Midterm</nombre-actividad>
+				<fecha>15/05/2027</fecha>
+				<calificacion>8</calificacion>
+				<observaciones>Good statistical reasoning.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E012">
+				<nombre-actividad>Statistics - Final Exam</nombre-actividad>
+				<fecha>20/07/2027</fecha>
+				<calificacion>9</calificacion>
+				<observaciones>Excellent hypothesis testing results.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A007">
+			<nombre>Sara</nombre>
+			<apellidos>Torres</apellidos>
+			<DNI>77777777J</DNI>
+			<fecha-nacimiento>12/09/1993</fecha-nacimiento>
+			<direccion>Plaza Mayor 2, Murcia</direccion>
+			<correo-electronico>sara.torres@email.com</correo-electronico>
+			<telefono>600 777 007</telefono>
+			<fecha-alta>01/03/2027</fecha-alta>
+			<estado>activo</estado>
+			<evaluacion codigo="E013">
+				<nombre-actividad>Statistics - Midterm</nombre-actividad>
+				<fecha>15/05/2027</fecha>
+				<calificacion>10</calificacion>
+				<observaciones>Perfect score, exceptional analysis.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+			<evaluacion codigo="E014">
+				<nombre-actividad>Statistics - Final Exam</nombre-actividad>
+				<fecha>20/07/2027</fecha>
+				<calificacion>9</calificacion>
+				<observaciones>Very strong performance.</observaciones>
+				<estado>aprobado</estado>
+			</evaluacion>
+		</alumno>
+		<alumno id="A008">
+			<nombre>Andrés</nombre>
+			<apellidos>Navarro</apellidos>
+			<DNI>88888888K</DNI>
+			<fecha-nacimiento>05/12/2002</fecha-nacimiento>
+			<direccion>Calle Real 33, Granada</direccion>
+			<correo-electronico>andres.navarro@email.com</correo-electronico>
+			<telefono>600 888 008</telefono>
+			<fecha-alta>01/09/2026</fecha-alta>
+			<estado>baja</estado>
+			<evaluacion codigo="E015">
+				<nombre-actividad>HTML5 - Final Project</nombre-actividad>
+				<fecha>15/12/2026</fecha>
+				<calificacion>5</calificacion>
+				<observaciones>Below expectations, needs review.</observaciones>
+				<estado>suspenso</estado>
+			</evaluacion>
+			<evaluacion codigo="E016">
+				<nombre-actividad>CSS - Responsive Design</nombre-actividad>
+				<fecha>10/02/2027</fecha>
+				<calificacion>4</calificacion>
+				<observaciones>Did not meet minimum requirements.</observaciones>
+				<estado>suspenso</estado>
+			</evaluacion>
+		</alumno>
+	</alumnos>
+
+	<matriculas>
+		<matricula codigo="M001">
+			<alumno-id>A001</alumno-id>
+			<curso-id>LMS</curso-id>
+			<fecha-matricula>01/09/2026</fecha-matricula>
+			<importe-abonado>0 €</importe-abonado>
+			<estado-pago>exento</estado-pago>
+			<forma-pago>N/A</forma-pago>
+			<pago>
+				<fecha>01/09/2026</fecha>
+				<importe>0 €</importe>
+				<metodo-pago>N/A</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M002">
+			<alumno-id>A002</alumno-id>
+			<curso-id>LMS</curso-id>
+			<fecha-matricula>01/09/2026</fecha-matricula>
+			<importe-abonado>0 €</importe-abonado>
+			<estado-pago>exento</estado-pago>
+			<forma-pago>N/A</forma-pago>
+			<pago>
+				<fecha>01/09/2026</fecha>
+				<importe>0 €</importe>
+				<metodo-pago>N/A</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M003">
+			<alumno-id>A003</alumno-id>
+			<curso-id>LMS</curso-id>
+			<fecha-matricula>01/09/2026</fecha-matricula>
+			<importe-abonado>0 €</importe-abonado>
+			<estado-pago>exento</estado-pago>
+			<forma-pago>N/A</forma-pago>
+			<pago>
+				<fecha>01/09/2026</fecha>
+				<importe>0 €</importe>
+				<metodo-pago>N/A</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M004">
+			<alumno-id>A008</alumno-id>
+			<curso-id>LMS</curso-id>
+			<fecha-matricula>01/09/2026</fecha-matricula>
+			<importe-abonado>0 €</importe-abonado>
+			<estado-pago>exento</estado-pago>
+			<forma-pago>N/A</forma-pago>
+			<pago>
+				<fecha>01/09/2026</fecha>
+				<importe>0 €</importe>
+				<metodo-pago>N/A</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M005">
+			<alumno-id>A004</alumno-id>
+			<curso-id>PY</curso-id>
+			<fecha-matricula>01/01/2027</fecha-matricula>
+			<importe-abonado>500 €</importe-abonado>
+			<estado-pago>pagado</estado-pago>
+			<forma-pago>transferencia</forma-pago>
+			<pago>
+				<fecha>01/01/2027</fecha>
+				<importe>500 €</importe>
+				<metodo-pago>transferencia bancaria</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M006">
+			<alumno-id>A005</alumno-id>
+			<curso-id>PY</curso-id>
+			<fecha-matricula>01/01/2027</fecha-matricula>
+			<importe-abonado>500 €</importe-abonado>
+			<estado-pago>pagado</estado-pago>
+			<forma-pago>tarjeta</forma-pago>
+			<pago>
+				<fecha>01/01/2027</fecha>
+				<importe>500 €</importe>
+				<metodo-pago>tarjeta de crédito</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M007">
+			<alumno-id>A006</alumno-id>
+			<curso-id>DS</curso-id>
+			<fecha-matricula>01/03/2027</fecha-matricula>
+			<importe-abonado>800 €</importe-abonado>
+			<estado-pago>pagado</estado-pago>
+			<forma-pago>transferencia</forma-pago>
+			<pago>
+				<fecha>01/03/2027</fecha>
+				<importe>800 €</importe>
+				<metodo-pago>transferencia bancaria</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M008">
+			<alumno-id>A007</alumno-id>
+			<curso-id>DS</curso-id>
+			<fecha-matricula>01/03/2027</fecha-matricula>
+			<importe-abonado>800 €</importe-abonado>
+			<estado-pago>pagado</estado-pago>
+			<forma-pago>tarjeta</forma-pago>
+			<pago>
+				<fecha>01/03/2027</fecha>
+				<importe>800 €</importe>
+				<metodo-pago>tarjeta de débito</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M009">
+			<alumno-id>A001</alumno-id>
+			<curso-id>PY</curso-id>
+			<fecha-matricula>01/01/2027</fecha-matricula>
+			<importe-abonado>500 €</importe-abonado>
+			<estado-pago>pendiente</estado-pago>
+			<forma-pago>transferencia</forma-pago>
+			<pago>
+				<fecha>15/01/2027</fecha>
+				<importe>250 €</importe>
+				<metodo-pago>transferencia bancaria</metodo-pago>
+			</pago>
+		</matricula>
+		<matricula codigo="M010">
+			<alumno-id>A003</alumno-id>
+			<curso-id>DS</curso-id>
+			<fecha-matricula>01/03/2027</fecha-matricula>
+			<importe-abonado>800 €</importe-abonado>
+			<estado-pago>pagado</estado-pago>
+			<forma-pago>tarjeta</forma-pago>
+			<pago>
+				<fecha>01/03/2027</fecha>
+				<importe>800 €</importe>
+				<metodo-pago>tarjeta de crédito</metodo-pago>
+			</pago>
+		</matricula>
+	</matriculas>
+</academia>   

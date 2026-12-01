@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+	<product code="P01">
+		<name>Producto 01</name>
+		<price>12,99&euro;</price>
+		<category>Papelería</category>
+	</product>
+	<product code="P02">
+		<name>Producto 01</name>
+		<price>2,35&euro;</price>
+		<category>Juguetes</category>
+	</product>
+</catalog>

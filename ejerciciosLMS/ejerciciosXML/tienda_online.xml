@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tienda>
+	<pruductos></productos>
+	<proveedores></proveedores>
+	<relaciones-de-suministro></relaciones-de-suministro>
+	<clientes></clientes>
+	<direcciones-de-envio></direcciones-de-envio>
+	<pedidos></pedidos>
+	<lineas-de-pedido></lineas-de-pedido>
+	<envios></envios>
+	<eventos-de-seguimiento></eventos-de-seguimeinto>
+	<facturas></facturas>
+	<lineas-de-factura></lineas-de-factura>
+	
+</tienda>

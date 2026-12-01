@@ -1,0 +1,23 @@
+ul{
+	padding-left:0;
+	width:140px;
+}
+
+li a{
+	display: block;
+	text-decoration:none;
+	color:white;
+	padding:10px 20px;
+	background-color:blue;
+	margin-bottom:10px;
+	text-align:center;
+}
+
+
+li a:hover{
+	outline:2px solid red;
+}
+
+li a:focus{
+	outline:2px solid red;
+}

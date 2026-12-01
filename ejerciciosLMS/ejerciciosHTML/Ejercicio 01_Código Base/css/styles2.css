@@ -1,0 +1,26 @@
+/*ejercicio 2*/
+
+a{
+	color:red;
+	text-decoration:none;
+}
+
+a:visited{
+	color:green;
+	background:red;
+}
+
+a:hover{
+	color:white;
+	background:red;
+	text-decoration:underline;
+}
+
+a:active{
+	color:hotpink;
+}
+
+a:focus{
+	color:blue;
+	text-decoration:underline;
+}

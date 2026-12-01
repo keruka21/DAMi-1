@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Información y formulario LGBTIQ+</title>
+	<link rel="stylesheet" type="text/css" href="style1.css">
+</head>
+<body>
+
+	<!-- MAIN -->
+	<main>
+		<h1>Información y formulario LGBTIQ+</h1>
+
+		<section>
+			<h2>Tabla de identidades y conceptos</h2>
+			<table>
+				<thead>
+					<tr class="red">
+						<th>Categoría</th>
+						<th>Identidad / Orientación</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr class="orange">
+						<td rowspan="3" class="celda-orientacion">
+							<a href="https://en.wikipedia.org/wiki/Sexual_orientation" target="_blank" class="white link-sin-subrayar">
+								Orientación sexual
+							</a>
+						</td>
+						<td class="white">Lesbiana</td>
+					</tr>
+					<tr class="yellow">
+						<td class="black">Gay</td>
+					</tr>
+					<tr class="green">
+						<td class="white">Bisexual</td>
+					</tr>
+					<tr class="blue">
+						<td rowspan="2" class="white">
+							<div class="flex-c">
+								<span>Identidad de género</span>
+								<img alt="Identidad de género" src="identidad-image.png" width="100" class="img-identidad">
+							</div>
+						</td>
+						<td class="white">Transgénero</td>
+					</tr>
+					<tr class="purple">
+						<td class="white">Queer</td>
+					</tr>
+				</tbody>
+			</table>
+		</section>
+
+		<section class="form">
+			<h2>Formulario de participación</h2>
+			<form>
+				<label for="nombre">Nombre:</label>
+				<input id="nombre" class="input-nombre" type="text" placeholder="Escribe tu nombre">
+
+				<label>¿Qué temas LGBTIQ+ te interesan? (Puedes elegir varios)</label>
+				<div class="opcion">
+					<input id="tema1" type="checkbox">
+					<label for="tema1" class="orange-c opcion-label">Educación y sensibilización</label>
+				</div>
+				<div class="opcion">
+					<input id="tema2" type="checkbox">
+					<label for="tema2" class="yellow-c opcion-label">Derechos y legislación</label>
+				</div>
+				<div class="opcion">
+					<input id="tema3" type="checkbox">
+					<label for="tema3" class="green-c opcion-label">Cultura y arte LGBTIQ+</label>
+				</div>
+				<div class="opcion">
+					<input id="tema4" type="checkbox">
+					<label for="tema4" class="blue-c opcion-label">Salud y bienestar</label>
+				</div>
+
+				<label>¿Cuál es tu nivel de apoyo a la comunidad LGBTIQ+?</label>
+				<div class="opcion">
+					<input id="apoyo-alto" name="apoyo" type="radio">
+					<label for="apoyo-alto" class="red-c opcion-label">Alto</label>
+				</div>
+				<div class="opcion">
+					<input id="apoyo-medio" name="apoyo" type="radio">
+					<label for="apoyo-medio" class="orange-c opcion-label">Medio</label>
+				</div>
+				<div class="opcion">
+					<input id="apoyo-bajo" name="apoyo" type="radio">
+					<label for="apoyo-bajo" class="yellow-c opcion-label">Bajo</label>
+				</div>
+
+				<button class="green white" type="submit">Enviar</button>
+			</form>
+		</section>
+	</main>
+</body>
+</html>

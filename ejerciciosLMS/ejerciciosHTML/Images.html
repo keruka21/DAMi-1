@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+	<style>
+		section{
+		border:3px solid black;
+		margin-bottom:1.5rem;
+		background-color:rgba(255, 255, 255, 0.7);
+		}
+		p{
+		max-width:650px;
+		}
+
+	</style>
+</head>
+<body <body style="background-image: url('../images/blue_background.jpg');">
+
+<section>
+	<h2>Sunflower</h2>
+	<p>A continuación insertamos una imagen
+		<img src="..\images\sunflower.png" alt= "Sunflower" width="200"/>
+	que es un girasol.</p>
+	<p>Ahora colocamos la misma imagen otra vez:<br>
+		<img src="..\images\sunflower.png" alt= "Sunflower"/><br>
+	</p>
+	<p> Encima de esto hay dos imágenes</p>
+</section>
+<section>
+	<h2>Exercise 2</h2>
+	
+	<img src="../images/dog_1.jpg" alt= "Dog 1" width="400"/>
+	<img src="../images/dog_3.jpg" alt= "Dog 3" height="100"/>
+	<img src="../images/dog_2.jpg" alt= "Dog 2" width="100" height="200"/>
+	
+</section>
+<section>
+	<h2>Exercise 3</h2>
+	<h1>Title</h1>
+	<picture>
+		<source srcset="../images/dog_3.jpg" media="(min-width: 650px) and (orientation:portrait)"/>
+		<source srcset="../images/dog_2.jpg" media="(min-width: 450px) and (orientation:portrait)"/>
+		<img src="../images/dog_1.jpg" alt="My default image"/>
+
+	</picture>
+	<p>
+		Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam leo risus, vehicula tincidunt sapien non, viverra euismod lacus.
+		Integer consequat erat sed nisi vehicula, vel porttitor turpis sollicitudin.
+		Morbi at commodo lacus. Suspendisse vel felis quis arcu aliquam aliquam.
+		Morbi aliquam, sem vel bibendum laoreet, metus dolor sagittis nulla, in mattis libero enim vestibulum mi.
+		Sed aliquam nulla at faucibus sollicitudin. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+		Sed dignissim felis diam, ac condimentum arcu porta vitae. Maecenas eu pretium lectus. Aliquam eget urna non quam faucibus finibus.
+		Suspendisse sagittis tortor risus, nec eleifend metus aliquet sit amet. Suspendisse et vehicula nisi.
+	</p>
+</section>
+   
+   
+</body>
+</html>

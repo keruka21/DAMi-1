@@ -1,0 +1,132 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background-color: #eef2f7;
+	color: #1f2d3d;
+	font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navegación principal */
+nav {
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	background-color: #ffffff;
+	border-bottom: 2px solid #c5d0dd;
+	font-size: 22px;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav a {
+	display: inline-block;
+	color: #3b556d;
+	padding: 12px 10px;
+	text-decoration: none;
+}
+
+nav a:hover {
+	color: #ff6b6b;
+}
+
+/* Menú lateral (Aside) */
+aside {
+	float: right;
+	background-color: #3b556d;
+	color: #ffffff;
+	width: 270px;
+	min-height: 400px;
+	padding: 15px;
+}
+
+aside h2 {
+	color: #ffeaa7;
+	margin-bottom: 12px;
+}
+
+aside ul {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+}
+
+aside ul li {
+	font-size: 16px;
+	padding: 12px;
+	background-color: rgba(255, 255, 255, 0.1);
+	margin-bottom: 8px;
+}
+
+aside ul ul {
+	margin-top: 8px;
+}
+
+/* Sección principal */
+section {
+	background-color: #dce3ec;
+	color: #1f2d3d;
+	min-height: 120px;
+	max-height: 700px;
+	padding: 20px;
+	margin-right: 300px;
+	overflow-y: auto;
+}
+
+section h1 {
+	margin-top: 0;
+	margin-bottom: 10px;
+}
+
+/* Artículos */
+article {
+	margin: 8px;
+	font-size: 17px;
+	color: #34495e;
+	padding: 12px;
+	border-radius: 8px;
+}
+
+article:nth-of-type(odd) {
+	background-color: #ffffff;
+}
+
+article:nth-of-type(even) {
+	background-color: #cbd9e6;
+}
+
+article h3 {
+	border-bottom: 2px solid #2c3e50;
+	padding-bottom: 4px;
+	margin-bottom: 10px;
+}
+
+article p {
+	margin-bottom: 8px;
+}
+
+article p:first-of-type {
+	color: #000000;
+	text-align: center;
+	border: 3px solid #34495e;
+	background-color: rgba(255, 255, 255, 0.6);
+	padding: 10px;
+}
+
+/* Enlaces de sección */
+section a {
+	color: #2e86de;
+	text-decoration: underline;
+}
+
+section a:hover {
+	color: #ff6b6b;
+}

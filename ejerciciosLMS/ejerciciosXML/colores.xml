@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="estilo-colores.css"?>
+<mezcla_de_colores>
+	<mezcla resultado="naranja">
+		<color>rojo</color>
+		y
+		<color>amarillo</color>
+	</color>
+	<mezcla resultado="gris">
+		<color>negro</color>
+		y 
+		<color>blanco</color>
+	</mezcla>
+	<mezcla resultado="verde claro">
+	<color>amarillo</color>
+	,
+	<color>azul</color>
+	y
+	<color>blanco</color>
+	</mezcla>
+</mezcla_de_colores>

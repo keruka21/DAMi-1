@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<marcadores>
+	<pagina>
+		<nombre>Google</nombre>
+		<descripcion>Buscador.</descripcion>
+		<URL>http://www.google.es/</URL>
+	</pagina>
+	<pagina>
+		<nombre>Wikipedia</nombre>
+		<descripcion>La enciclopedia libre.</descripcion>
+		<URL>http://www.google.es/</URL>
+	</pagina>
+	<pagina>
+		<nombre>W3C</nombre>
+		<descripcion>World Wide Web Consortium.</descripcion>
+		<URL>http://www.w3.org/</URL>
+	</pagina>	
+</marcadores>

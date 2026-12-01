@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<estudiantes>
+  <estudiante id="1">
+    <Nombre>Maria</nombre>
+    <edad>20</edad>
+  </estudiante id="2">
+  <estudiante>
+    <nombre>Pedro</nombre>
+    <edad>21</edad>
+  </estudiante>
+</estudiantes>
+

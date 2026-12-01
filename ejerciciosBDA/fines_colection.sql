@@ -27,4 +27,4 @@ CREATE TABLE fine (
     paid VARCHAR(3) NOT NULL CHECK (paid IN ('Sí', 'No')),
     FOREIGN KEY (police_code) REFERENCES police (police_code),
     FOREIGN KEY (plate_no) REFERENCES vehicle (plate_no)
-);   
+);
