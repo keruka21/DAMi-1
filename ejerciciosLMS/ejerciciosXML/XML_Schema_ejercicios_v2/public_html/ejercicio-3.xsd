@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:element name="alumnos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="dni" type="xsd:string"/>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <xsd:element name="direccion">
+                                <xsd:complexType>
+                                    <xsd:sequence>
+                                        <xsd:element name="calle" type="xsd:string"/>
+                                        <xsd:element name="numero" type="xsd:integer"/>
+                                        <xsd:element name="ciudad" type="xsd:string"/>
+                                        <xsd:element name="provincia" type="xsd:string"/>
+                                    </xsd:sequence>
+                                </xsd:complexType>
+                            </xsd:element>
+                            <xsd:element name="telefono" type="xsd:string"/>
+                        </xsd:sequence>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema> 
