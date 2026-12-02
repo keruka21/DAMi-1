@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<alumno xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="ejercicio-1.xsd">
+    <dni>11111111</dni>
+    <nombre>Iraide Etxeberria</nombre>
+    <direccion>
+        <calle>Kalenagusia</calle>
+        <numero>5</numero>
+        <ciudad>Bilbao</ciudad>
+        <provincia>Bizkaia</provincia>
+    </direccion>
+    <telefono>944000000</telefono>
+</alumno>
+
+<!--
+Definir un esquema para que los datos de alumno contenidos en el siguientefichero sean validados
+correctamente.
+Todos los elementos son obligatorios, deben aparecer en dicho orden y sólo una vez.
+-->
