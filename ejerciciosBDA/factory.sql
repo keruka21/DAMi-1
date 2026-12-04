@@ -1,5 +1,4 @@
-CREATE DATABASE factory
-  CHARACTER SET utf8mb4
+CREATE DATABASE factory;
 USE factory;
 
 CREATE TABLE supplier (

@@ -9,8 +9,8 @@ CREATE TABLE vehicle (
 );
 
 CREATE TABLE police (
-    police_code VARCHAR(5) PRIMARY KEY,
-    police_officer_code VARCHAR(5),
+    police_code CHAR(5) PRIMARY KEY,
+    police_officer_code CHAR(5),
     name VARCHAR(30) NOT NULL,
     FOREIGN KEY (police_officer_code)
         REFERENCES police (police_code)
@@ -18,13 +18,35 @@ CREATE TABLE police (
 
 CREATE TABLE fine (
     fine_no INT AUTO_INCREMENT PRIMARY KEY,
-    police_code VARCHAR(5) NOT NULL,
+    police_code CHAR(5) NOT NULL,
     plate_no CHAR(7) NOT NULL,
     fine_date DATE NOT NULL DEFAULT (CURRENT_DATE),
     place VARCHAR(20) NOT NULL,
-    amount DOUBLE NOT NULL CHECK (amount >= 15 AND amount <= 600),
+    amount DECIMAL(5,2) NOT NULL CHECK (amount >= 15 AND amount <= 600),
     description VARCHAR(50) NOT NULL,
-    paid VARCHAR(3) NOT NULL CHECK (paid IN ('Sí', 'No')),
-    FOREIGN KEY (police_code) REFERENCES police (police_code),
-    FOREIGN KEY (plate_no) REFERENCES vehicle (plate_no)
+    paid BOOLEAN NOT NULL DEFAULT FALSE,
+    FOREIGN KEY (police_code)
+        REFERENCES police (police_code),
+    FOREIGN KEY (plate_no)
+        REFERENCES vehicle (plate_no)
 );
+
+INSERT INTO vehicle (plate_no, make_model, tax)
+VALUES
+    ("0001ZZZ", "Nissan Patrol", 90.00),
+    ("0654BBC",	"Mercedes 300D", 110.00),
+    ("0001GGG",	"Ford Fiesta 1.1", 48.80),
+    ("0120BTT",	"Citroen AX", 61.35),
+    ("9788KDD",	"Opel Astra", 75.50);
+
+INSERT INTO police (police_code, police_officer_code, name)
+VALUES
+    ("GU005", NULL, "Javier Valle Soler"),
+    ("GU002", "GU005", "María Alcázar Sol"),
+    ("GU001", "GU002", "Miguel Gil Romero"),
+    ("GU003", "GU002", "Carlos Siles Bezue"),
+    ("GU004", "GU002", "Emilio Gil Pérez");
+
+INSERT INTO fine (fine_no, police_code, plate_no, fine_date, place, amount, description, paid)
+VALUES
+

@@ -1,7 +1,4 @@
-CREATE DATABASE school_soccer_league
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_es_0900_as_ci;
-
+CREATE DATABASE school_soccer_league;
 USE school_soccer_league;
 
 CREATE TABLE team (
