@@ -2,7 +2,7 @@ package ud05Vehiculo;
 
 import java.util.Scanner;
 
-public class GestionAlquilerVehiculos {
+public class VehiculoMain {
 
     /* MÉTODOS AUXILIARES */
 

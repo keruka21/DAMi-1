@@ -1,4 +1,4 @@
-package ud06Personal;
+package ud06;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -119,20 +119,16 @@ public class GestionPersonal {
     // Opción 2: modifica el departamento de un empleado dado su id
     public static void modificarDepartamentoEmpleado(ArrayList<Personal> listaPersonal, Scanner sc) {
         int idBuscar;
-        boolean encontrado;
-        boolean esJefe;
+        boolean encontrado = false;
+        boolean esJefe = false;
         String nuevoDepartamento;
-        int i;
+        int i = 0;
         Personal personaActual;
         Empleado empActual;
 
         System.out.print("Introduce el ID del empleado: ");
         idBuscar = sc.nextInt();
         sc.nextLine();
-
-        encontrado = false;
-        esJefe = false;
-        i = 0;
 
         while (i < listaPersonal.size() && !encontrado && !esJefe) {
             personaActual = listaPersonal.get(i);

@@ -1,4 +1,4 @@
-package ud06Personal;
+package ud06;
 
 import java.time.LocalDate;
 
