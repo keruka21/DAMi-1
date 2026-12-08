@@ -2,7 +2,7 @@ package coleccionProfesor;
 
 import java.time.LocalDate;
 
-public class Articulo extends Publicacion{
+public class Articulo extends Publicacion {
 	private String medio;
 
 	public Articulo(LocalDate fecha, String titulo, String medio) {
@@ -20,9 +20,6 @@ public class Articulo extends Publicacion{
 
 	@Override
 	public String toString() {
-		return "Articulo [medio=" + medio + ", toString()=" + super.toString() + "]";
+		return "Articulo [medio=" + medio + ", " + super.toString() + "]";
 	}
-	
-	
-	
 }
