@@ -231,4 +231,146 @@ public class Principal {
 							System.out.print("Introduce el medio de publicación: ");
 							medio = sc.nextLine().trim();
 							// .getPublicaciones() es un método propio de Profesor; .add() es propio de Java;
-							//
+							// new Articulo(...) llama al constructor propio de Articulo
+							profesor.getPublicaciones().add(new Articulo(fecha, titulo, medio));
+							System.out.println("Artículo añadido correctamente.");
+						}
+					} else {
+						System.out.println("Error: tipo de publicación no válido.");
+					}
+
+					System.out.print("¿Deseas introducir otra publicación? (S/N): ");
+					continuar = sc.nextLine().trim();
+				}
+			}
+		}
+	}
+
+	// 3. Mostrar los libros galardonados de un año concreto
+	public static void mostrarLibrosGalardonados(ArrayList<Profesor> aProfesores, Scanner sc) {
+		int anio; // Año consultado por el usuario
+		int i; // Índice externo para recorrer los profesores
+		int j; // Índice interno para recorrer las publicaciones de cada profesor
+		Profesor profActual; // Profesor que se está revisando en cada iteración
+		Publicacion pubActual; // Publicación actual del profesor
+		Libro libroActual; // Referencia tipada como Libro cuando la publicación es un libro
+		boolean hayLibros; // Indica si se ha encontrado al menos un libro premiado en ese año
+
+		System.out.print("Introduce el año: ");
+		anio = sc.nextInt();
+		sc.nextLine();
+
+		hayLibros = false;
+		System.out.println("\n=== Libros galardonados en el año " + anio + " ===");
+
+		// .size() y .get() son métodos propios de Java (ArrayList)
+		for (i = 0; i < aProfesores.size(); i++) {
+			profActual = aProfesores.get(i);
+			// .getPublicaciones() es un método propio de Profesor; .size() y .get() son propios de Java
+			for (j = 0; j < profActual.getPublicaciones().size(); j++) {
+				pubActual = profActual.getPublicaciones().get(j);
+				// instanceof es un operador propio de Java para comprobar el tipo real del objeto
+				if (pubActual instanceof Libro) {
+					libroActual = (Libro) pubActual;
+					// .isPremiado() es un método propio de Libro; .getAnio() es un método propio de Publicacion
+					if (libroActual.isPremiado() && libroActual.getAnio() == anio) {
+						// .getFecha(), .getTitulo() y .getIsbn() son métodos propios de las clases del modelo;
+						// .getNombre() y Profesor.getDepartamento() son métodos propios de Profesor
+						System.out.println("Fecha: " + libroActual.getFecha()
+								+ " | Título: " + libroActual.getTitulo()
+								+ " | ISBN: " + libroActual.getIsbn()
+								+ " | Profesor: " + profActual.getNombre()
+								+ " | Departamento: " + Profesor.getDepartamento());
+						hayLibros = true;
+					}
+				}
+			}
+		}
+
+		if (!hayLibros) {
+			System.out.println("No hay libros premiados en el año " + anio + ".");
+		}
+	}
+
+	// 4. Listado de los profesores ordenados por nombre
+	public static void listarProfesores(ArrayList<Profesor> aProfesores) {
+		ArrayList<Profesor> copiaOrdenada; // Copia de la lista original para ordenarla sin modificar el orden base
+		int i; // Índice para recorrer la lista ordenada
+
+		// .isEmpty() es un método propio de Java (ArrayList)
+		if (aProfesores.isEmpty()) {
+			System.out.println("No hay profesores registrados.");
+		} else {
+			// new ArrayList<>(...) es constructor propio de Java; .sort() y Comparator.comparing() son métodos propios de Java;
+			// Profesor::getNombre es referencia a un método propio de Profesor; String.CASE_INSENSITIVE_ORDER es constante de Java
+			copiaOrdenada = new ArrayList<Profesor>(aProfesores);
+			copiaOrdenada.sort(Comparator.comparing(Profesor::getNombre, String.CASE_INSENSITIVE_ORDER));
+
+			System.out.println("\n=== Listado de profesores (ordenados por nombre) ===");
+			// .size() y .get() son propios de Java; .toString() llama al método propio sobrescrito en Profesor
+			for (i = 0; i < copiaOrdenada.size(); i++) {
+				System.out.println(copiaOrdenada.get(i).toString());
+			}
+		}
+	}
+
+	// 5. Salir
+	public static void salir() {
+		System.out.println("Saliendo del programa. Hasta pronto :-)");
+	}
+
+	// Muestra un mensaje cuando la opción del menú no está entre 1 y 5.
+	public static void opcionNoValida() {
+		System.out.println("Opción no válida. Introduce una opción del 1 al 5.");
+	}
+
+	// MAIN ---------------------------------------------------------------------------------
+	// Punto de entrada del programa: gestiona el menú repetitivo y coordina las opciones.
+	public static void main(String[] args) {
+		ArrayList<Profesor> aProfesores; // Colección principal donde se almacenan los profesores
+		int opcion; // Opción del menú elegida por el usuario
+		Scanner sc; // Objeto Scanner para leer datos desde la consola
+
+		// new ArrayList<>() y new Scanner(...) son constructores propios de Java
+		aProfesores = new ArrayList<Profesor>();
+		sc = new Scanner(System.in);
+
+		do {
+			System.out.println("\n=== MENÚ ===");
+			System.out.println("1. Introducir un nuevo profesor");
+			System.out.println("2. Añadir publicación");
+			System.out.println("3. Mostrar libros galardonados de un año concreto");
+			System.out.println("4. Listado de los profesores");
+			System.out.println("5. Salir");
+
+			System.out.print("Elige una opción: ");
+			opcion = sc.nextInt();
+			sc.nextLine();
+
+			// Cada caso invoca a un método propio de la clase Principal
+			switch (opcion) {
+				case 1:
+					introducir(aProfesores, sc);
+					break;
+				case 2:
+					anadirPublicacion(aProfesores, sc);
+					break;
+				case 3:
+					mostrarLibrosGalardonados(aProfesores, sc);
+					break;
+				case 4:
+					listarProfesores(aProfesores);
+					break;
+				case 5:
+					salir();
+					break;
+				default:
+					opcionNoValida();
+					break;
+			}
+		} while (opcion != 5);
+
+		// .close() es un método propio de Java (Scanner)
+		sc.close();
+	}
+}
