@@ -2,10 +2,10 @@ package coleccionProfesor;
 
 import java.time.LocalDate;
 
-public class Libro extends Publicacion{
+public class Libro extends Publicacion {
 	private String isbn;
 	private boolean premiado;
-	
+
 	public Libro(LocalDate fecha, String titulo, String isbn, boolean premiado) {
 		super(fecha, titulo);
 		this.isbn = isbn;
@@ -30,10 +30,6 @@ public class Libro extends Publicacion{
 
 	@Override
 	public String toString() {
-		return "Libro [isbn=" + isbn + ", premiado=" + premiado + ", toString()=" + super.toString() + "]";
+		return "Libro [isbn=" + isbn + ", premiado=" + (premiado ? "S" : "N") + ", " + super.toString() + "]";
 	}
-
-	
-	
-	
 }
