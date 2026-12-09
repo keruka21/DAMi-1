@@ -51,39 +51,4 @@ xsi:noNamespaceSchemaLocation="ejercicio-3.xsd">
         2 -> si
         3 a -> si
         3 b -> no
-        
-4) Crea un tipo nuevo con el elemento direccion.
-5) Añade los siguientes atributos:
-    a) Cambia el elemento dni y ponlo como atributo al elemento alumno, es obligatorio.
-    b) Añade al elemento alumno un atributo repetidor que por defecto es false.
-    c) Añade al elemento alumno un atributo fechaNacimiento, es obligatorio.
-6) Añade las siguientes restricciones:
-    a) El número de la dirección debe ser como mínimo 1 y como máximo 1000, ambosinclusive.
-    b) La calle debe contener como máximo 100 caracteres.
-    c) Ciudad y provincia ambas máximo 50 caracteres.
-    d) El teléfono y el móvil deben contener exactamente 9 caracteres numéricos.
-    e) El dni debe contener exactamente 8 dígitos y una letra en mayúsculas.
-7) Crea un tipo nuevo para el dni, otro para ambos teléfonos, otro para calle y otro para ciudad y provincia.
-8) Añade al elemento ciudad el atributo codPostal. Añade a la calle el atributo tipo. Ambos son opcionales. Añade
-al final del elemento direccion un elemento vacío opcional llamado verificado.
-9) Añade al final del elemento alumno un elemento opcional vacío discapacidad que contiene un atributo
-obligatorio llamado grado.
-10) Añade las siguientes restricciones:
-    a) El tipo de calle sólo puede ser uno de los siguientes: calle, carretera, camino, plaza, avenida,travesia.
-    b) El grado de la discapacidad tiene que contener un número de máximo 2 cifras y el símbolo porcentaje.
-11) A continuación de la dirección, añade el elemento direccionTrabajo, es opcional. Contiene exactamente lo
-mismo que el elemento direccion excepto porque no tiene el elemento verificado.
-12) A continuación del email, el alumno puede tener padre y madre. Podrán aparecer como máximo 2 veces (puede
-tener sólo un padre, sólo una madre, madre y padre, 2 padres, 2 madres o ninguno de ellos). Padre y madre
-serán de tipo “progenitor” que contendrá el nombre y un teléfono de contacto (en ese orden).
-13) Define un tipo de datos de esquemas XML que valide el siguiente fragmento de un documento XML:
-    <temperatura escala=”Celsius”>37</temperatura>
-El tipo de datos del elemento temperatura es integer, y el del atributo escala uno derivado de string que
-solamente permita los valores Celsius, Farenheit o Kelvin.
-14) Construye los tipos de datos de esquemas XML más adecuados para representar:
-    a. Una matrícula de coche actual española, como 1234-BCD (no se permiten vocales)
-    b. Un DNI o un NIE, que sean alternativa uno de otro
-    DNI: 8 dígitos + carácter de control
-    NIE: 1 letra (X, Y o Z) + 8 dígitos + carácter de control
-    Carácter de control: cualquier letra de la A a la Z exceptuando 3: I, O y U
 -->

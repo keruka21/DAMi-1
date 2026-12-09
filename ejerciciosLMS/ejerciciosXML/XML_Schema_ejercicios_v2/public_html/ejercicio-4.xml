@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8' ?> 
+<!-- was: <?xml version="1.0" encoding="ISO-8859-1"?> -->
+<alumnos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="ejercicio-4.xsd">
+    <alumno dni="11111111" repetidor="">
+        <nombre>Iraide Etxeberria</nombre>
+        <direccion>
+            <calle>Kalenagusia</calle>
+            <numero>5</numero>
+            <ciudad>Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+    <telefono>944000000</telefono>
+    </alumno>
+    <alumno dni="22222222">
+        <nombre>Joseba Mikel Zarraga</nombre>
+        <direccion>
+            <calle>Gorbeia</calle>
+            <numero>75</numero>
+            <ciudad>Artea</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <telefonos>
+            <telefono>944999999</telefono>
+        </telefonos>
+        <moviles>
+            <movil></movil>
+        </moviles>
+        <email></email>
+        <repetidor></repetidor>
+    </alumno>
+</alumnos>
+<!--
+4) Crea un tipo nuevo con el elemento direccion.
+-->

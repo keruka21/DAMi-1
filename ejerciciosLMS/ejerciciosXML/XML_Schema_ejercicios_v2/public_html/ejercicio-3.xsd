@@ -1,13 +1,15 @@
 <?xml version="1.0"?>
 <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <!--MAIN-->
     <xsd:element name="alumnos">
         <xsd:complexType>
             <xsd:sequence>
                 <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
-                    <xsd:attribute name="dni" use="required"/>
-                    <xsd:attribute name="repetidor" default="false"/>
                     <xsd:complexType>
                         <xsd:sequence>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <xsd:element name="dni" type="xsd:string"/>
                             <xsd:element name="nombre" type="xsd:string"/>
                             <xsd:element name="direccion" type="xsd:direccion"/> 
                             <xsd:choice>
@@ -26,21 +28,25 @@
                                     </xsd:complexType>
                                 </xsd:element>
                             </xsd:choice>
-                            <xsd:element name="email" type="xsd:string" minOccurs="1"/>
+                            <xsd:element name="email" type="xsd:string"/>
                         </xsd:sequence>
                     </xsd:complexType>
                 </xsd:element>
             </xsd:sequence>
         </xsd:complexType>
     </xsd:element>
+    
+    <!--CUSTOM TYPES-->
+    
+    <xs:complexType name="direccion">
+        <xsd:sequence>
+            <xsd:element name="calle" type="xsd:string"/>
+            <xsd:element name="numero" type="xsd:integer"/>
+            <xsd:element name="ciudad" type="xsd:string"/>
+            <xsd:element name="provincia" type="xsd:string"/>
+        </xsd:sequence>
+    </xsd:complexType>
 </xsd:schema> 
 
-<xs:complexType name="direccion">
-    <xsd:sequence>
-        <xsd:element name="calle" type="xsd:string"/>
-        <xsd:element name="numero" type="xsd:integer"/>
-        <xsd:element name="ciudad" type="xsd:string"/>
-        <xsd:element name="provincia" type="xsd:string"/>
-    </xsd:sequence>
-</xsd:complexType>
+
    
