@@ -15,7 +15,7 @@ De cada libro queremos saber:
 • ISBN: Identificador único de libro (letras y números) 
 • Premiado: S/N si el libro ha sido premiado o no en algún momento 
 De cada artículo queremos saber: 
-• Medio: lugar de publicación (El Correo, Muy interesante, Nature…) 
+• Medio: lugar de publicación (Papel o Digital) 
 El programa principal gestiona un menú repetitivo como se especifica a continuación: (Cada opción debe ser un método)
 1. Introducir un nuevo profesor. 
 Se pide el email del profesor. Si ya existe, se muestra un mensaje de error.
@@ -313,15 +313,11 @@ public class Principal {
 			}
 		}
 	}
+	/*implement compare*/
 
 	// 5. Salir
 	public static void salir() {
 		System.out.println("Saliendo del programa. Hasta pronto :-)");
-	}
-
-	// Muestra un mensaje cuando la opción del menú no está entre 1 y 5.
-	public static void opcionNoValida() {
-		System.out.println("Opción no válida. Introduce una opción del 1 al 5.");
 	}
 
 	// MAIN ---------------------------------------------------------------------------------
@@ -365,7 +361,7 @@ public class Principal {
 					salir();
 					break;
 				default:
-					opcionNoValida();
+					System.out.println("Opción no válida. Introduce una opción del 1 al 5.");
 					break;
 			}
 		} while (opcion != 5);

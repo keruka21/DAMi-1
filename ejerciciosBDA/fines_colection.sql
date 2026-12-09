@@ -50,3 +50,4 @@ VALUES
 INSERT INTO fine (fine_no, police_code, plate_no, fine_date, place, amount, description, paid)
 VALUES
 
+
