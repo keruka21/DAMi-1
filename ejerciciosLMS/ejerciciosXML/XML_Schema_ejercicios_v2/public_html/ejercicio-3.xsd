@@ -4,21 +4,29 @@
         <xsd:complexType>
             <xsd:sequence>
                 <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:attribute name="dni" use="required"/>
+                    <xsd:attribute name="repetidor" default="false"/>
                     <xsd:complexType>
                         <xsd:sequence>
-                            <xsd:element name="dni" type="xsd:string"/>
                             <xsd:element name="nombre" type="xsd:string"/>
-                            <xsd:element name="direccion">
-                                <xsd:complexType>
-                                    <xsd:sequence>
-                                        <xsd:element name="calle" type="xsd:string"/>
-                                        <xsd:element name="numero" type="xsd:integer"/>
-                                        <xsd:element name="ciudad" type="xsd:string"/>
-                                        <xsd:element name="provincia" type="xsd:string"/>
-                                    </xsd:sequence>
-                                </xsd:complexType>
-                            </xsd:element>
-                            <xsd:element name="telefono" type="xsd:string"/>
+                            <xsd:element name="direccion" type="xsd:direccion"/> 
+                            <xsd:choice>
+                                <xsd:element name="telefonos" minOccurs="1" maxOccurs="2">
+                                    <xsd:complexType>
+                                        <xsd:sequence>
+                                            <xsd:element name="telefono" type="xsd:string"/>
+                                        </xsd:sequence>
+                                    </xsd:complexType>
+                                </xsd:element>
+                                <xsd:element name="moviles" minOccurs="0" maxOccurs="3">
+                                    <xsd:complexType>
+                                        <xsd:sequence>
+                                            <xsd:element name="movil" type="xsd:string"/>
+                                        </xsd:sequence>
+                                    </xsd:complexType>
+                                </xsd:element>
+                            </xsd:choice>
+                            <xsd:element name="email" type="xsd:string" minOccurs="1"/>
                         </xsd:sequence>
                     </xsd:complexType>
                 </xsd:element>
@@ -26,3 +34,13 @@
         </xsd:complexType>
     </xsd:element>
 </xsd:schema> 
+
+<xs:complexType name="direccion">
+    <xsd:sequence>
+        <xsd:element name="calle" type="xsd:string"/>
+        <xsd:element name="numero" type="xsd:integer"/>
+        <xsd:element name="ciudad" type="xsd:string"/>
+        <xsd:element name="provincia" type="xsd:string"/>
+    </xsd:sequence>
+</xsd:complexType>
+   
