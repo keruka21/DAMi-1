@@ -24,10 +24,9 @@ xsi:noNamespaceSchemaLocation="ejercicio-3.xsd">
             <telefono>944999999</telefono>
         </telefonos>
         <moviles>
-            <movil></movil>
+            <movil>666666666</movil>
         </moviles>
         <email></email>
-        <repetidor></repetidor>
     </alumno>
 </alumnos>
 

@@ -47,7 +47,4 @@ VALUES
     ("GU003", "GU002", "Carlos Siles Bezue"),
     ("GU004", "GU002", "Emilio Gil Pérez");
 
-INSERT INTO fine (fine_no, police_code, plate_no, fine_date, place, amount, description, paid)
-VALUES
-
 
