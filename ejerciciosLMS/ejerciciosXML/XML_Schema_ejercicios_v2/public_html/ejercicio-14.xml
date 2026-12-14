@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vehiculoYConductor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                    xsi:noNamespaceSchemaLocation="ejercicio-14.xsd">
+    <matricula>1234-BCD</matricula>
+    <nie>X12345678B</nie>
+</vehiculoYConductor>
+
+<!--
+14.Construye los tipos de datos de esquemas XML más adecuados para representar:
+  a. Una matrícula de coche actual española, como 1234-BCD (no se permiten vocales)
+  b. Un DNI o un NIE, que sean alternativa uno de otro
+    DNI: 8 dígitos + carácter de control
+    NIE: 1 letra (X, Y o Z) + 8 dígitos + carácter de control
+  Carácter de control: cualquier letra de la A a la Z exceptuando 3: I, O y U
+-->

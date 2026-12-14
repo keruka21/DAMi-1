@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:complexType name="tipoDireccion">
+        <xsd:sequence>
+            <xsd:element name="calle">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:string">
+                        <xsd:maxLength value="100"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="numero">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:integer">
+                        <xsd:minInclusive value="1"/>
+                        <xsd:maxInclusive value="1000"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="ciudad">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:string">
+                        <xsd:maxLength value="50"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="provincia">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:string">
+                        <xsd:maxLength value="50"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:element name="alumnos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <xsd:element name="direccion" type="tipoDireccion"/>
+                            <xsd:choice>
+                                <xsd:element name="telefono" minOccurs="1" maxOccurs="2">
+                                    <xsd:simpleType>
+                                        <xsd:restriction base="xsd:string">
+                                            <xsd:pattern value="[0-9]{9}"/>
+                                        </xsd:restriction>
+                                    </xsd:simpleType>
+                                </xsd:element>
+                                <xsd:element name="movil" minOccurs="1" maxOccurs="3">
+                                    <xsd:simpleType>
+                                        <xsd:restriction base="xsd:string">
+                                            <xsd:pattern value="[0-9]{9}"/>
+                                        </xsd:restriction>
+                                    </xsd:simpleType>
+                                </xsd:element>
+                            </xsd:choice>
+                            <xsd:element name="email" type="xsd:string"/>
+                        </xsd:sequence>
+                        <xsd:attribute name="dni" use="required">
+                            <xsd:simpleType>
+                                <xsd:restriction base="xsd:string">
+                                    <xsd:pattern value="[0-9]{8}[A-Z]"/>
+                                </xsd:restriction>
+                            </xsd:simpleType>
+                        </xsd:attribute>
+                        <xsd:attribute name="repetidor" type="xsd:boolean" default="false"/>
+                        <xsd:attribute name="fechaNacimiento" type="xsd:date" use="required"/>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>
+
+<!--
+6) Añade las siguientes restricciones:
+  a) El número de la dirección debe ser como mínimo 1 y como máximo 1000, ambos inclusive.
+  b) La calle debe contener como máximo 100 caracteres.
+  c) Ciudad y provincia ambas máximo 50 caracteres.
+  d) El teléfono y el móvil deben contener exactamente 9 caracteres numéricos.
+  e) El dni debe contener exactamente 8 dígitos y una letra en mayúsculas.
+-->

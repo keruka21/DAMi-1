@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<!--4.Crea un tipo nuevo con el elemento direccion.-->
+    <xsd:complexType name="tipoDireccion">
+        <xsd:sequence>
+            <xsd:element name="calle" type="xsd:string"/>
+            <xsd:element name="numero" type="xsd:integer"/>
+            <xsd:element name="ciudad" type="xsd:string"/>
+            <xsd:element name="provincia" type="xsd:string"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:element name="alumnos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="dni" type="xsd:string"/>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <xsd:element name="direccion" type="tipoDireccion"/>
+                            <xsd:choice>
+                                <xsd:element name="telefono" type="xsd:string" minOccurs="1" maxOccurs="2"/>
+                                <xsd:element name="movil" type="xsd:string" minOccurs="1" maxOccurs="3"/>
+                            </xsd:choice>
+                            <xsd:element name="email" type="xsd:string"/>
+                        </xsd:sequence>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>

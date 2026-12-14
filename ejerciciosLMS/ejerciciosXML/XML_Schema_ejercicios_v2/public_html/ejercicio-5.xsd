@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:complexType name="tipoDireccion">
+        <xsd:sequence>
+            <xsd:element name="calle" type="xsd:string"/>
+            <xsd:element name="numero" type="xsd:integer"/>
+            <xsd:element name="ciudad" type="xsd:string"/>
+            <xsd:element name="provincia" type="xsd:string"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:element name="alumnos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <xsd:element name="direccion" type="tipoDireccion"/>
+                            <xsd:choice>
+                                <xsd:element name="telefono" type="xsd:string" minOccurs="1" maxOccurs="2"/>
+                                <xsd:element name="movil" type="xsd:string" minOccurs="1" maxOccurs="3"/>
+                            </xsd:choice>
+                            <xsd:element name="email" type="xsd:string"/>
+                        </xsd:sequence>
+                        <xsd:attribute name="dni" type="xsd:string" use="required"/>
+                        <xsd:attribute name="repetidor" type="xsd:boolean" default="false"/>
+                        <xsd:attribute name="fechaNacimiento" type="xsd:date" use="required"/>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>
+
+<!--
+5. Añade los siguientes atributos:
+  a) Cambia el elemento dni y ponlo como atributo al elemento alumno, es obligatorio.
+  b) Añade al elemento alumno un atributo repetidor que por defecto es false.
+  c) Añade al elemento alumno un atributo fechaNacimiento, es obligatorio
+-->

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:simpleType name="tipoEscala">
+        <xsd:restriction base="xsd:string">
+            <xsd:enumeration value="Celsius"/>
+            <xsd:enumeration value="Farenheit"/>
+            <xsd:enumeration value="Kelvin"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:complexType name="tipoTemperatura">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:integer">
+                <xsd:attribute name="escala" type="tipoEscala" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+    <xsd:element name="temperatura" type="tipoTemperatura"/>
+</xsd:schema>
+
+<!--
+13.Define un tipo de datos de esquemas XML que valide el siguiente fragmento de un documento XML:
+  <temperatura escala=”Celsius”>37</temperatura>
+El tipo de datos del elemento temperatura es integer, y el del atributo escala uno derivado de string que
+solamente permita los valores Celsius, Farenheit o Kelvin.
+-->

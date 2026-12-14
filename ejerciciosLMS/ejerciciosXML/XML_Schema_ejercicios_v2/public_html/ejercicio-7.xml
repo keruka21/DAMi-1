@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<alumnos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="ejercicio-7.xsd">
+    <alumno dni="11111111H" fechaNacimiento="2002-05-14">
+        <nombre>Iraide Etxeberria</nombre>
+        <direccion>
+            <calle>Kalenagusia</calle>
+            <numero>5</numero>
+            <ciudad>Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <telefono>944000000</telefono>
+        <email>iraide@example.com</email>
+    </alumno>
+    <alumno dni="22222222J" repetidor="true" fechaNacimiento="2001-11-03">
+        <nombre>Joseba Mikel Zarraga</nombre>
+        <direccion>
+            <calle>Gorbeia</calle>
+            <numero>75</numero>
+            <ciudad>Artea</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <movil>611000111</movil>
+        <movil>611000222</movil>
+        <email>joseba@example.com</email>
+    </alumno>
+</alumnos>
+
+<!--
+7. Crea un tipo nuevo para el dni, otro para ambos teléfonos, otro para calle y otro para ciudad y provincia.
+-->

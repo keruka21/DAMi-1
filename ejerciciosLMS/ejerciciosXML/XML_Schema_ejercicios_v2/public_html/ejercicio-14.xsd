@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:simpleType name="tipoMatricula">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{4}-[B-DF-HJ-NP-TV-Z]{3}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:simpleType name="tipoDni">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{8}[A-HJ-NP-TV-Z]"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:simpleType name="tipoNie">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[XYZ][0-9]{8}[A-HJ-NP-TV-Z]"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:element name="vehiculoYConductor">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="matricula" type="tipoMatricula"/>
+                <xsd:choice>
+                    <xsd:element name="dni" type="tipoDni"/>
+                    <xsd:element name="nie" type="tipoNie"/>
+                </xsd:choice>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>
+
+<!--
+14.Construye los tipos de datos de esquemas XML más adecuados para representar:
+  a. Una matrícula de coche actual española, como 1234-BCD (no se permiten vocales)
+  b. Un DNI o un NIE, que sean alternativa uno de otro
+    DNI: 8 dígitos + carácter de control
+    NIE: 1 letra (X, Y o Z) + 8 dígitos + carácter de control
+  Carácter de control: cualquier letra de la A a la Z exceptuando 3: I, O y U
+-->

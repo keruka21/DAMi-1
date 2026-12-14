@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<temperatura xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="ejercicio-13.xsd" escala="Celsius">
+  37
+</temperatura>
+
+<!--
+13.Define un tipo de datos de esquemas XML que valide el siguiente fragmento de un documento XML:
+  <temperatura escala=”Celsius”>37</temperatura>
+El tipo de datos del elemento temperatura es integer, y el del atributo escala uno derivado de string que
+solamente permita los valores Celsius, Farenheit o Kelvin.
+-->

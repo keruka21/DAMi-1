@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:simpleType name="tipoDni">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{8}[A-Z]"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:simpleType name="tipoTelefono">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{9}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:simpleType name="tipoNombreCalle">
+        <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:simpleType name="tipoLugar">
+        <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="50"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:complexType name="tipoCalle">
+        <xsd:simpleContent>
+            <xsd:extension base="tipoNombreCalle">
+                <xsd:attribute name="tipo" type="xsd:string"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+    <xsd:complexType name="tipoCiudad">
+        <xsd:simpleContent>
+            <xsd:extension base="tipoLugar">
+                <xsd:attribute name="codPostal" type="xsd:string"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+    <xsd:complexType name="tipoDireccion">
+        <xsd:sequence>
+            <xsd:element name="calle" type="tipoCalle"/>
+            <xsd:element name="numero">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:integer">
+                        <xsd:minInclusive value="1"/>
+                        <xsd:maxInclusive value="1000"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="ciudad" type="tipoCiudad"/>
+            <xsd:element name="provincia" type="tipoLugar"/>
+            <xsd:element name="verificado" minOccurs="0">
+                <xsd:complexType/>
+            </xsd:element>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:element name="alumnos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <xsd:element name="direccion" type="tipoDireccion"/>
+                            <xsd:choice>
+                                <xsd:element name="telefono" type="tipoTelefono" minOccurs="1" maxOccurs="2"/>
+                                <xsd:element name="movil" type="tipoTelefono" minOccurs="1" maxOccurs="3"/>
+                            </xsd:choice>
+                            <xsd:element name="email" type="xsd:string"/>
+                        </xsd:sequence>
+                        <xsd:attribute name="dni" type="tipoDni" use="required"/>
+                        <xsd:attribute name="repetidor" type="xsd:boolean" default="false"/>
+                        <xsd:attribute name="fechaNacimiento" type="xsd:date" use="required"/>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>
+
+<!--
+8. Añade al elemento ciudad el atributo codPostal.
+Añade a la calle el atributo tipo.
+Ambos son opcionales.
+Añade al final del elemento direccion un elemento vacío opcional llamado verificado.
+-->

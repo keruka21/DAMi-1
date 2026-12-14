@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="ISO-8859-1"?>
 <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <xsd:element name="alumnos">
         <xsd:complexType>
@@ -18,11 +18,38 @@
                                     </xsd:sequence>
                                 </xsd:complexType>
                             </xsd:element>
-                            <xsd:element name="telefono" type="xsd:string"/>
+                            <xsd:choice>
+                                <xsd:element name="telefono" type="xsd:string" minOccurs="1" maxOccurs="2"/>
+                                <xsd:element name="movil" type="xsd:string" minOccurs="1" maxOccurs="3"/>
+                            </xsd:choice>
+                            <xsd:element name="email" type="xsd:string"/>
                         </xsd:sequence>
                     </xsd:complexType>
                 </xsd:element>
             </xsd:sequence>
         </xsd:complexType>
     </xsd:element>
-</xsd:schema> 
+</xsd:schema>
+
+<!--
+3) Modifica el ejercicio anterior teniendo en cuenta:
+    a) El alumno tiene que tener obligatoriamente un teléfono y
+    opcionalmente otro más. Opcionalmente podrá tener un email
+    (el email irá a continuación del teléfono).
+    b) El alumno debe tener teléfono o móvil, pero sólo uno de ellos.
+    Si tiene móvil, puede tener hasta 3.
+    Obligatoriamente tiene que tener un email.
+c) Suponiendo que es indiferente el orden de los elementos, ¿se podría cambiar esto
+    <xs:element name="alumno" maxOccurs="unbounded">
+        <xs:complexType>
+            <xs:sequence>
+por esto otro?
+    <xs:element name="alumno" maxOccurs="unbounded">
+        <xs:complexType>
+            <xs:all>
+¿En qué ejercicio sí y en cuál no?
+    1 -> si
+    2 -> si
+    3 a -> si
+    3 b -> no
+-->

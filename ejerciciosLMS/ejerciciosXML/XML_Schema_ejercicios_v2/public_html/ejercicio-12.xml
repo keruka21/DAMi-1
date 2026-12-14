@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<alumnos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="ejercicio-12.xsd">
+    <alumno dni="11111111H" fechaNacimiento="2002-05-14">
+        <nombre>Iraide Etxeberria</nombre>
+        <direccion>
+            <calle tipo="calle">Kalenagusia</calle>
+            <numero>5</numero>
+            <ciudad codPostal="48001">Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+            <verificado/>
+        </direccion>
+        <direccionTrabajo>
+            <calle tipo="plaza">Euskadi</calle>
+            <numero>12</numero>
+            <ciudad codPostal="48009">Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccionTrabajo>
+        <telefono>944000000</telefono>
+        <email>iraide@example.com</email>
+        <madre>
+            <nombre>Miren Etxeberria</nombre>
+            <telefono>655111222</telefono>
+        </madre>
+        <padre>
+            <nombre>Jon Etxeberria</nombre>
+            <telefono>655333444</telefono>
+        </padre>
+    </alumno>
+    <alumno dni="22222222J" repetidor="true" fechaNacimiento="2001-11-03">
+        <nombre>Joseba Mikel Zarraga</nombre>
+        <direccion>
+            <calle tipo="camino">Gorbeia</calle>
+            <numero>75</numero>
+            <ciudad>Artea</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <movil>611000111</movil>
+        <email>joseba@example.com</email>
+        <padre>
+            <nombre>Andoni Zarraga</nombre>
+            <telefono>655555666</telefono>
+        </padre>
+    </alumno>
+</alumnos>
+
+<!--
+12. A continuación del email, el alumno puede tener padre y madre.
+Podrán aparecer como máximo 2 veces (puede tener sólo un padre, sólo una madre, madre y padre, 2 padres, 2 madres o ninguno de ellos).
+Padre y madre serán de tipo “progenitor” que contendrá el nombre y un teléfono de contacto (en ese orden).
+-->

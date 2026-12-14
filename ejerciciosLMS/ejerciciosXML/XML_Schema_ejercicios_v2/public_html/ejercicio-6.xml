@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<alumnos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="ejercicio-6.xsd">
+    <alumno dni="11111111H" fechaNacimiento="2002-05-14">
+        <nombre>Iraide Etxeberria</nombre>
+        <direccion>
+            <calle>Kalenagusia</calle>
+            <numero>5</numero>
+            <ciudad>Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <telefono>944000000</telefono>
+        <email>iraide@example.com</email>
+    </alumno>
+    <alumno dni="22222222J" repetidor="true" fechaNacimiento="2001-11-03">
+        <nombre>Joseba Mikel Zarraga</nombre>
+        <direccion>
+            <calle>Gorbeia</calle>
+            <numero>75</numero>
+            <ciudad>Artea</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <movil>611000111</movil>
+        <email>joseba@example.com</email>
+    </alumno>
+</alumnos>
+
+<!--
+6) Añade las siguientes restricciones:
+  a) El número de la dirección debe ser como mínimo 1 y como máximo 1000, ambos inclusive.
+  b) La calle debe contener como máximo 100 caracteres.
+  c) Ciudad y provincia ambas máximo 50 caracteres.
+  d) El teléfono y el móvil deben contener exactamente 9 caracteres numéricos.
+  e) El dni debe contener exactamente 8 dígitos y una letra en mayúsculas.
+-->

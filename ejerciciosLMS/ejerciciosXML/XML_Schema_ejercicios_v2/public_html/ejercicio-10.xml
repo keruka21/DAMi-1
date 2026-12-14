@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<alumnos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="ejercicio-10.xsd">
+    <alumno dni="11111111H" fechaNacimiento="2002-05-14">
+        <nombre>Iraide Etxeberria</nombre>
+        <direccion>
+            <calle tipo="avenida">Kalenagusia</calle>
+            <numero>5</numero>
+            <ciudad codPostal="48001">Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+            <verificado/>
+        </direccion>
+        <telefono>944000000</telefono>
+        <email>iraide@example.com</email>
+        <discapacidad grado="45%"/>
+    </alumno>
+    <alumno dni="22222222J" repetidor="true" fechaNacimiento="2001-11-03">
+        <nombre>Joseba Mikel Zarraga</nombre>
+        <direccion>
+            <calle tipo="camino">Gorbeia</calle>
+            <numero>75</numero>
+            <ciudad>Artea</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <movil>611000111</movil>
+        <email>joseba@example.com</email>
+    </alumno>
+</alumnos>
+
+<!--
+10. Añade las siguientes restricciones:
+  a) El tipo de calle sólo puede ser uno de los siguientes: calle, carretera, camino, plaza, avenida, travesia.
+  b) El grado de la discapacidad tiene que contener un número de máximo 2 cifras y el símbolo porcentaje.
+-->

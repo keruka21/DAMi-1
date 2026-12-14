@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<alumnos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="ejercicio-8.xsd">
+    <alumno dni="11111111H" fechaNacimiento="2002-05-14">
+        <nombre>Iraide Etxeberria</nombre>
+        <direccion>
+            <calle tipo="calle">Kalenagusia</calle>
+            <numero>5</numero>
+            <ciudad codPostal="48001">Bilbao</ciudad>
+            <provincia>Bizkaia</provincia>
+            <verificado/>
+        </direccion>
+        <telefono>944000000</telefono>
+        <email>iraide@example.com</email>
+    </alumno>
+    <alumno dni="22222222J" repetidor="true" fechaNacimiento="2001-11-03">
+        <nombre>Joseba Mikel Zarraga</nombre>
+        <direccion>
+            <calle>Gorbeia</calle>
+            <numero>75</numero>
+            <ciudad>Artea</ciudad>
+            <provincia>Bizkaia</provincia>
+        </direccion>
+        <movil>611000111</movil>
+        <email>joseba@example.com</email>
+    </alumno>
+</alumnos>
+
+<!--
+8. Añade al elemento ciudad el atributo codPostal.
+Añade a la calle el atributo tipo.
+Ambos son opcionales.
+Añade al final del elemento direccion un elemento vacío opcional llamado verificado.
+-->
