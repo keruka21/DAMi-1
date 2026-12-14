@@ -47,6 +47,28 @@ VALUES
     ("GU003", "GU002", "Carlos Siles Bezue"),
     ("GU004", "GU002", "Emilio Gil Pérez");
 
-INSERT INTO fine (fine_no, police_code, plate_no, fine_date, place, amount, description, paid)
-VALUES
+ALTER TABLE vehicle
+    MODIFY tax DOUBLE;
 
+DELETE FROM vehicle WHERE plate_no = "0001ZZZ";
+
+ALTER TABLE police
+    ADD police_station ENUM("Bilbo", "Getxo");
+
+
+-- 1. Eliminar la FK que referencia vehicle(plate_no)
+-- ALTER TABLE fine DROP FOREIGN KEY fine_ibfk_2;
+
+-- 2. Ahora sí, cambiar el tipo
+-- ALTER TABLE fine MODIFY plate_no INT CHECK (plate_no > 0);
+
+-- 3. (Opcional) Re-crear la FK — solo si vehicle.plate_no también se cambia a INT
+-- ALTER TABLE fine
+--  ADD CONSTRAINT fk_fine_plate
+--  FOREIGN KEY (plate_no) REFERENCES vehicle (plate_no);   
+
+
+ALTER TABLE fine
+    MODIFY description VARCHAR(100) NOT NULL;
+
+SELECT * FROM police;

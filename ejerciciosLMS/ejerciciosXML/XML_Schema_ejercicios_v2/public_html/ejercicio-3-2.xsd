@@ -1,0 +1,212 @@
+<?xml version="1.0"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+    <!-- ═══════════ 7) TIPOS SIMPLES ═══════════ -->
+
+    <!-- 6e) DNI: 8 dígitos + 1 letra mayúscula -->
+    <xsd:simpleType name="tipoDNI">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{8}[A-Z]"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- 6d) Teléfono/móvil: exactamente 9 dígitos -->
+    <xsd:simpleType name="tipoTelefono">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{9}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- 6b) Calle: máx 100 caracteres -->
+    <xsd:simpleType name="tipoCalle">
+        <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- 6c) Ciudad/Provincia: máx 50 caracteres -->
+    <xsd:simpleType name="tipoCiudadProvincia">
+        <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="50"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- 10a) Tipo de calle -->
+    <xsd:simpleType name="tipoTipoCalle">
+        <xsd:restriction base="xsd:string">
+            <xsd:enumeration value="calle"/>
+            <xsd:enumeration value="carretera"/>
+            <xsd:enumeration value="camino"/>
+            <xsd:enumeration value="plaza"/>
+            <xsd:enumeration value="avenida"/>
+            <xsd:enumeration value="travesia"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- 10b) Grado de discapacidad: 1-2 cifras + % -->
+    <xsd:simpleType name="tipoGradoDiscapacidad">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{1,2}%"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- ═══════════ 4, 6, 8, 11) TIPOS COMPLEJOS ═══════════ -->
+
+    <!-- 4) Tipo Dirección (con restricciones 6, atributos 8) -->
+    <xsd:complexType name="tipoDireccion">
+        <xsd:sequence>
+            <xsd:element name="calle">
+                <xsd:complexType>
+                    <xsd:simpleContent>
+                        <xsd:extension base="tipoCalle">
+                            <!-- 8) Atributo tipo (opcional) -->
+                            <xsd:attribute name="tipo" type="tipoTipoCalle" use="optional"/>
+                        </xsd:extension>
+                    </xsd:simpleContent>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="numero">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:integer">
+                        <xsd:minInclusive value="1"/>
+                        <xsd:maxInclusive value="1000"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="ciudad">
+                <xsd:complexType>
+                    <xsd:simpleContent>
+                        <xsd:extension base="tipoCiudadProvincia">
+                            <!-- 8) Atributo codPostal (opcional) -->
+                            <xsd:attribute name="codPostal" type="xsd:string" use="optional"/>
+                        </xsd:extension>
+                    </xsd:simpleContent>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="provincia" type="tipoCiudadProvincia"/>
+            <!-- 8) Elemento vacío opcional -->
+            <xsd:element name="verificado" type="xsd:empty" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <!-- 11) Tipo DirecciónTrabajo (sin verificado) -->
+    <xsd:complexType name="tipoDireccionTrabajo">
+        <xsd:sequence>
+            <xsd:element name="calle">
+                <xsd:complexType>
+                    <xsd:simpleContent>
+                        <xsd:extension base="tipoCalle">
+                            <xsd:attribute name="tipo" type="tipoTipoCalle" use="optional"/>
+                        </xsd:extension>
+                    </xsd:simpleContent>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="numero">
+                <xsd:simpleType>
+                    <xsd:restriction base="xsd:integer">
+                        <xsd:minInclusive value="1"/>
+                        <xsd:maxInclusive value="1000"/>
+                    </xsd:restriction>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="ciudad">
+                <xsd:complexType>
+                    <xsd:simpleContent>
+                        <xsd:extension base="tipoCiudadProvincia">
+                            <xsd:attribute name="codPostal" type="xsd:string" use="optional"/>
+                        </xsd:extension>
+                    </xsd:simpleContent>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="provincia" type="tipoCiudadProvincia"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <!-- 12) Tipo Progenitor -->
+    <xsd:complexType name="tipoProgenitor">
+        <xsd:sequence>
+            <xsd:element name="nombre" type="xsd:string"/>
+            <xsd:element name="telefonoContacto" type="tipoTelefono"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <!-- ═══════════ ELEMENTO RAÍZ ═══════════ -->
+    <xsd:element name="alumnos">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="alumno" minOccurs="0" maxOccurs="unbounded">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name="nombre" type="xsd:string"/>
+                            <!-- 4) Dirección -->
+                            <xsd:element name="direccion" type="tipoDireccion"/>
+                            <!-- 11) Dirección de trabajo (opcional) -->
+                            <xsd:element name="direccionTrabajo" type="tipoDireccionTrabajo" minOccurs="0"/>
+                            <!-- 3b) Teléfono O móvil -->
+                            <xsd:choice>
+                                <xsd:element name="telefono" type="tipoTelefono"/>
+                                <xsd:element name="movil" type="tipoTelefono" maxOccurs="3"/>
+                            </xsd:choice>
+                            <!-- 3b) Email obligatorio -->
+                            <xsd:element name="email" type="xsd:string"/>
+                            <!-- 12) Padre/Madre (máx 2 en total) -->
+                            <xsd:choice minOccurs="0" maxOccurs="2">
+                                <xsd:element name="padre" type="tipoProgenitor"/>
+                                <xsd:element name="madre" type="tipoProgenitor"/>
+                            </xsd:choice>
+                            <!-- 9) Discapacidad (opcional, vacío, con atributo obligatorio) -->
+                            <xsd:element name="discapacidad" minOccurs="0">
+                                <xsd:complexType>
+                                    <xsd:attribute name="grado" type="tipoGradoDiscapacidad" use="required"/>
+                                </xsd:complexType>
+                            </xsd:element>
+                        </xsd:sequence>
+                        <!-- 5a) dni como atributo obligatorio -->
+                        <xsd:attribute name="dni" type="tipoDNI" use="required"/>
+                        <!-- 5b) repetidor (default false) -->
+                        <xsd:attribute name="repetidor" type="xsd:boolean" default="false"/>
+                        <!-- 5c) fechaNacimiento obligatorio -->
+                        <xsd:attribute name="fechaNacimiento" type="xsd:date" use="required"/>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+
+    <!-- ═══════════ 13) TEMPERATURA ═══════════ -->
+    <xsd:simpleType name="tipoEscala">
+        <xsd:restriction base="xsd:string">
+            <xsd:enumeration value="Celsius"/>
+            <xsd:enumeration value="Farenheit"/>
+            <xsd:enumeration value="Kelvin"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <xsd:element name="temperatura">
+        <xsd:complexType>
+            <xsd:simpleContent>
+                <xsd:extension base="xsd:integer">
+                    <xsd:attribute name="escala" type="tipoEscala" use="required"/>
+                </xsd:extension>
+            </xsd:simpleContent>
+        </xsd:complexType>
+    </xsd:element>
+
+    <!-- ═══════════ 14) MATRÍCULA Y DNI/NIE ═══════════ -->
+
+    <!-- 14a) Matrícula: 4 dígitos + guion + 3 consonantes (sin vocales) -->
+    <xsd:simpleType name="tipoMatricula">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[0-9]{4}-[BCDFGHJKLMNPRSTVWXYZ]{3}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+    <!-- 14b) DNI o NIE (alternativa) -->
+    <!-- Carácter de control: A-Z excepto I, O, U -->
+    <xsd:simpleType name="tipoDNINIE">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="([0-9]{8}|[XYZ][0-9]{8})[ABDEFGHJKLMNPQRSTVWXYZ]"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+
+</xsd:schema>   

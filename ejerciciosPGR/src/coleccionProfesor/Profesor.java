@@ -5,15 +5,15 @@ import java.util.ArrayList;
 public class Profesor {
 	private String email;
 	private String nombre;
-	private static final String DEPARTAMENTO="informatica";
+	private static final String DEPARTAMENTO = "Informática";
 	private ArrayList<Publicacion> publicaciones;
-	
+
 	public Profesor(String email, String nombre, ArrayList<Publicacion> publicaciones) {
 		this.email = email;
 		this.nombre = nombre;
 		this.publicaciones = publicaciones;
 	}
-	
+
 	public Profesor() {
 		this.email = "";
 		this.nombre = "";
@@ -48,9 +48,25 @@ public class Profesor {
 		return DEPARTAMENTO;
 	}
 
+	public void mostrarDatosCompletos() {
+		System.out.println("\n--- Datos del profesor ---");
+		System.out.println("Email: " + email);
+		System.out.println("Nombre: " + nombre);
+		System.out.println("Departamento: " + DEPARTAMENTO);
+		System.out.println("Publicaciones:");
+
+		if (publicaciones.isEmpty()) {
+			System.out.println("  No tiene publicaciones registradas.");
+		} else {
+			for (int i = 0; i < publicaciones.size(); i++) {
+				System.out.println("  - " + publicaciones.get(i).toString());
+			}
+		}
+	}
+
 	@Override
 	public String toString() {
-		return "Profesor [email=" + email + ", nombre=" + nombre + ", publicaciones=" + publicaciones + "]";
+		return "Profesor [email=" + email + ", nombre=" + nombre + ", departamento=" + DEPARTAMENTO
+				+ ", publicaciones=" + publicaciones + "]";
 	}
-	
 }

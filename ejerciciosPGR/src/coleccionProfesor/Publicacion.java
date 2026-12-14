@@ -5,7 +5,7 @@ import java.time.LocalDate;
 public class Publicacion {
 	protected LocalDate fecha;
 	protected String titulo;
-	
+
 	public Publicacion(LocalDate fecha, String titulo) {
 		this.fecha = fecha;
 		this.titulo = titulo;
@@ -32,9 +32,12 @@ public class Publicacion {
 		this.titulo = titulo;
 	}
 
+	public int getAnio() {
+		return fecha.getYear();
+	}
+
 	@Override
 	public String toString() {
 		return "Publicacion [fecha=" + fecha + ", titulo=" + titulo + "]";
 	}
-	
 }

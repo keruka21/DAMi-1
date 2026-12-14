@@ -2,27 +2,29 @@ package coleccionProfesor;
 
 import java.time.LocalDate;
 
-public class Articulo extends Publicacion{
-	private String medio;
+public class Articulo extends Publicacion {
+	private Medio medio;
 
 	public Articulo(LocalDate fecha, String titulo, String medio) {
 		super(fecha, titulo);
-		this.medio = medio;
+		if(medio.equalsIgnoreCase("digital")){
+			this.medio = Medio.DIGITAL;
+		}else {
+			this.medio = Medio.PAPEL;
+		}
 	}
 
-	public String getMedio() {
+	public Medio getMedio() {
 		return medio;
 	}
 
-	public void setMedio(String medio) {
+	public void setMedio(Medio medio) {
 		this.medio = medio;
 	}
 
 	@Override
 	public String toString() {
-		return "Articulo [medio=" + medio + ", toString()=" + super.toString() + "]";
+		return "Articulo [medio=" + medio + ", fecha=" + fecha + ", titulo=" + titulo + "]";
 	}
-	
-	
-	
+
 }
