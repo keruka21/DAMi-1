@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE centro SYSTEM "Educational_centre.dtd">
+
+<centro>
+    <aula idAula="G1" ciclo="DAW">
+        <nombre>1DAW-A</nombre>
+        <alumno nia="A001" repetidor="no">
+            <nombre>Lorea</nombre>
+            <apellidos>Mendieta</apellidos>
+            <edad>19</edad>
+        </alumno>
+        <alumno nia="A002">
+            <nombre>Ane</nombre>
+            <apellidos>Lopez</apellidos>
+        </alumno>
+    </aula>
+</centro>

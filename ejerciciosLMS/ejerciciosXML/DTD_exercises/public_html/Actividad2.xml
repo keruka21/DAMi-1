@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE centro SYSTEM "Actividad2.dtd">
+
+<centro>
+    <alumnos>
+        <alumno id="a1" tipo="chachi" tutor="PGR-Lei">
+            <nombre>Kelea</nombre>
+            <edad>33</edad>
+            <curso>DAMi 1</curso>
+            <telefono>666666666</telefono>
+        </alumno>
+        <alumno id="a2" tipo="pistachi" tutor="PGR-Lei">
+            <nombre>Iker</nombre>
+            <edad>21</edad>
+            <curso>DAMi 1</curso>
+            <telefono>555555555</telefono>
+        </alumno>
+         <alumno id="a" tipo="mimimimimi" tutor="LMS-Jon">
+            <nombre>June</nombre>
+            <edad>18</edad>
+            <curso>DAMi 1</curso>
+        </alumno>
+    </alumnos>
+    <tutores>
+        <tutor codigo="PGR-Lei">
+            <nombre>Leire</nombre>
+        </tutor>
+         <tutor codigo="LMS-Jon">
+            <nombre>Jon</nombre>
+        </tutor>
+    </tutores>
+</centro>
+
+
+<!--
+4. Ejercicio – ID e IDREF (tags en castellano)
+
+Enunciado: Para almacenar los datos de un centro educativo en formato XML:
+    Definir los tutores: nombre y código (ID).
+    Definir los alumnos: nombre, edad, curso y tutor (IDREF).
+    Cada tutor debe estar relacionado con al menos un alumno.
+    Cada alumno puede tener un elemento teléfono opcional.
+    La DTD debe ser interna.
+
+Requisitos:
+    Un único elemento raíz: <centro>.
+    Dentro de <centro> deben estar los elementos <tutores> y <alumnos>.
+    El elemento <tutores> debe contener al menos un <tutor>.
+    El elemento <alumnos> debe contener al menos dos <alumno>.
+    El elemento <tutor> tendrá el atributo codigo (#REQUIRED, ID).
+    El elemento <alumno> tendrá los atributos id (#REQUIRED, ID) y tutor (IDREF, #REQUIRED).
+    El elemento <alumno> tendrá los siguientes elementos, en este orden: <nombre>, <edad>, <curso>, <telefono>?.
+    Todos los elementos contendrán texto (#PCDATA).
+    Una vez conseguido esto, utilizar una DTD externa.
+
+Ten en cuenta:
+    Comprobar la validez de ID e IDREF mediante DTD.
+    Probar los elementos opcionales (?).
+    Las etiquetas deben estar correctamente abiertas y cerradas.
+    La anidación debe ser correcta.
+-->

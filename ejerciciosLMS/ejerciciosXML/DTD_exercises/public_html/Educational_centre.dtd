@@ -1,0 +1,12 @@
+<!ELEMENT centro (aula+)>
+<!ELEMENT aula (nombre, alumno+)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT alumno (nombre, apellidos, edad?)>
+<!ELEMENT apellidos (#PCDATA)>
+<!ELEMENT edad (#PCDATA)>
+<!ATTLIST aula
+    idAula ID #REQUIRED
+    ciclo (DAW | DAM | ASIR) #REQUIRED>
+<!ATTLIST alumno
+    nia ID #REQUIRED
+    repetidor (si | no) "no">

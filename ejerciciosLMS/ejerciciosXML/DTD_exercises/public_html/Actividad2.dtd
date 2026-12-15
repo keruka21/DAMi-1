@@ -1,0 +1,47 @@
+<!ELEMENT centro (alumnos, tutores)>
+<!ELEMENT alumnos (alumno+)>
+<!ELEMENT alumno (nombre, edad, curso, telefono?)>
+<!ATTLIST alumno id ID #REQUIRED>
+<!ATTLIST alumno tipo CDATA #IMPLIED> 
+<!ATTLIST alumno tutor IDREF #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT edad (#PCDATA)>
+<!ELEMENT curso (#PCDATA)>
+<!ELEMENT telefono (#PCDATA)>
+<!ELEMENT tutores (tutor+)>
+<!ELEMENT tutor (nombre)>
+<!ATTLIST tutor codigo ID #REQUIRED>
+<!-- no hace falta porque ya hemos definido un elemento nombre en alumno
+<!ELEMENT nombre (#PCDATA)>-->
+
+
+
+
+
+<!--
+4. Ejercicio – ID e IDREF (tags en castellano)
+
+Enunciado: Para almacenar los datos de un centro educativo en formato XML:
+    Definir los tutores: nombre y código (ID).
+    Definir los alumnos: nombre, edad, curso y tutor (IDREF).
+    Cada tutor debe estar relacionado con al menos un alumno.
+    Cada alumno puede tener un elemento teléfono opcional.
+    La DTD debe ser interna.
+
+Requisitos:
+    Un único elemento raíz: <centro>.
+    Dentro de <centro> deben estar los elementos <tutores> y <alumnos>.
+    El elemento <tutores> debe contener al menos un <tutor>.
+    El elemento <alumnos> debe contener al menos dos <alumno>.
+    El elemento <tutor> tendrá el atributo codigo (#REQUIRED, ID).
+    El elemento <alumno> tendrá los atributos id (#REQUIRED, ID) y tutor (IDREF, #REQUIRED).
+    El elemento <alumno> tendrá los siguientes elementos, en este orden: <nombre>, <edad>, <curso>, <telefono>?.
+    Todos los elementos contendrán texto (#PCDATA).
+    Una vez conseguido esto, utilizar una DTD externa.
+
+Ten en cuenta:
+    Comprobar la validez de ID e IDREF mediante DTD.
+    Probar los elementos opcionales (?).
+    Las etiquetas deben estar correctamente abiertas y cerradas.
+    La anidación debe ser correcta.
+-->

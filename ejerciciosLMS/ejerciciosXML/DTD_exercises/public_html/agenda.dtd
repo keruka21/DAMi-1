@@ -1,0 +1,24 @@
+<!ELEMENT agenda (contacto+)>
+
+<!ELEMENT contacto (nombre, apellidos, movil*, email?, fijo*, sexo?, pareja?, comentario)>
+<!ATTLIST contacto codigo ID #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT apellidos (#PCDATA)>
+
+<!ELEMENT movil (#PCDATA)>
+<!ATTLIST movil empresa CDATA #IMPLIED>
+
+<!ELEMENT email (#PCDATA)>
+<!ATTLIST email tipo (empresa | personal) #REQUIRED>
+
+<!ELEMENT fijo (#PCDATA)>
+
+<!ELEMENT sexo (hombre | mujer)>
+<!ELEMENT hombre EMPTY>
+<!ELEMENT mujer EMPTY>
+
+<!ELEMENT pareja EMPTY>
+<!ATTLIST pareja codigo IDREF #REQUIRED>
+
+<!ELEMENT comentario (#PCDATA)>

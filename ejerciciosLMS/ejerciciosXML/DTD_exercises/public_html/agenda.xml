@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE agenda SYSTEM "agenda.dtd">
+<agenda>
+    <contacto codigo="c1">
+        <nombre>Juan</nombre>
+        <apellidos>Abad</apellidos>
+        <movil empresa="Movistar">600000001</movil>
+        <movil>600000002</movil>
+        <email tipo="empresa">juan@empresa.com</email>
+        <fijo>910000001</fijo>
+        <sexo>
+            <hombre/>
+        </sexo>
+        <pareja codigo="c2"/>
+        <comentario>Contacto principal</comentario>
+    </contacto>
+
+    <contacto codigo="c2">
+        <nombre>María</nombre>
+        <apellidos>Gómez</apellidos>
+        <email tipo="personal">maria@gmail.com</email>
+        <fijo>910000002</fijo>
+        <fijo>910000003</fijo>
+        <sexo>
+            <mujer/>
+        </sexo>
+        <comentario>Contacto secundario</comentario>
+    </contacto>
+
+    <contacto codigo="c3">
+        <nombre>Pedro</nombre>
+        <apellidos>López</apellidos>
+        <comentario>Contacto de prueba</comentario>
+    </contacto>
+</agenda>
