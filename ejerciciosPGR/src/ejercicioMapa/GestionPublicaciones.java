@@ -99,7 +99,8 @@ public class GestionPublicaciones {
             publicaciones.put(id, new Publicacion(id, nombre, tipo));
             System.out.println("Publicación registrada correctamente.");
         }
-    }   
+    }
+    
     //mostrar publicaciones
     private static void mostrarPublicaciones(HashMap<String, Publicacion> publicaciones) {
         if (publicaciones.isEmpty()) {
