@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Esquema para validar inscripciones.xml -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="inscripciones">
+    <xs:complexType>
+      <xs:sequence>
+        <!-- Una o más inscripciones -->
+        <xs:element name="inscripcion" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <!-- Nombre obligatorio -->
+              <xs:element name="participante" type="xs:string" minOccurs="1"/>
+
+              <!-- Correo obligatorio: se valida como texto no vacío -->
+              <xs:element name="correo" minOccurs="1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:minLength value="1"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+
+              <!-- Entre uno y tres teléfonos -->
+              <xs:element name="telefono" type="xs:integer" minOccurs="1" maxOccurs="3"/>
+
+              <!-- Categoría limitada a los valores indicados -->
+              <xs:element name="categoria" minOccurs="1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:enumeration value="infantil"/>
+                    <xs:enumeration value="juvenil"/>
+                    <xs:enumeration value="adulto"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+
+              <!-- Cuota: hasta 4 dígitos en total y 2 decimales -->
+              <xs:element name="cuota" minOccurs="1">
+                <xs:simpleType>
+                  <xs:restriction base="xs:decimal">
+                    <xs:totalDigits value="4"/>
+                    <xs:fractionDigits value="2"/>
+                    <xs:minInclusive value="0"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+
+            <!-- Código obligatorio: dos letras mayúsculas y tres cifras -->
+            <xs:attribute name="codigo" use="required">
+              <xs:simpleType>
+                <xs:restriction base="xs:string">
+                  <xs:pattern value="[A-Z]{2}[0-9]{3}"/>
+                </xs:restriction>
+              </xs:simpleType>
+            </xs:attribute>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

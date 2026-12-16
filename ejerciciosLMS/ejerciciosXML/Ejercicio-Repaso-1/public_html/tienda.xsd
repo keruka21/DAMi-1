@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema version="1.0"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+    
+    <xs:element name="tienda">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="nombre" type="xs:string" minOccurs="1"/>
+                
+                <xs:element name="producto" minOccurs="1" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nombre" type="xs:string" minOccurs="1"/>
+                            <xs:element name="tipo" minOccurs="1">
+                                <xs:simpleType>
+                                  <xs:restriction base="xs:string">
+                                    <xs:enumeration value="periferico"/>
+                                    <xs:enumeration value="pantalla"/>
+                                    <xs:enumeration value="cpu"/>
+                                  </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            
+                            <xs:element name="stock" type="xs:integer" minOccurs="1"/>
+                            
+                            <xs:element name="precio" minOccurs="1">
+                                <xs:simpleType>
+                                  <xs:restriction base="xs:decimal">
+                                    <xs:totalDigits value="6"/>
+                                    <xs:fractionDigits value="2"/>
+                                    <xs:minInclusive value="0"/>
+                                  </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            
+                            <xs:element name="etiqueta" type="xs:string" minOccurs="0"/>
+                            
+                        </xs:sequence>
+                        <xs:attribute name="referencia" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

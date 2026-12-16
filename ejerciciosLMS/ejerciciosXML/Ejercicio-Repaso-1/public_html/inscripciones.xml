@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inscripciones xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="inscripciones.xsd">
+    <inscripcion codigo="JN042">
+        <participante>Jon</participante>
+        <correo>jon@profe.com</correo>
+        <telefono>555555555</telefono>
+        <telefono>666666666</telefono>
+        <categoria>adulto</categoria>
+        <cuota>34.40</cuota>
+    </inscripcion>
+    <inscripcion codigo="LR021">
+        <participante>Leire</participante>
+        <correo>LEIRE@profe.com</correo>
+        <telefono>444444444</telefono>
+        <telefono>777777777</telefono>
+        <telefono>888888888</telefono>
+        <categoria>adulto</categoria>
+        <cuota>23.90</cuota>
+    </inscripcion>
+</inscripciones>
+

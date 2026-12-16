@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE club SYSTEM "club.dtd">
+<club>
+        <actividad tipo="deportiva">
+            <nombre>Escalada</nombre>
+            <monitor>Leire</monitor>
+            <monitor>Unai</monitor>
+            <duración>90</duración>
+        </actividad>
+            <actividad tipo="cultural">
+            <nombre>Fotografía</nombre>
+            <monitor>Ane</monitor>
+            <duración>120</duración>
+        </actividad>
+</club>
+

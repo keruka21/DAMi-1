@@ -11,8 +11,7 @@
 <!ELEMENT tutores (tutor+)>
 <!ELEMENT tutor (nombre)>
 <!ATTLIST tutor codigo ID #REQUIRED>
-<!-- no hace falta porque ya hemos definido un elemento nombre en alumno
-<!ELEMENT nombre (#PCDATA)>-->
+<!-- no hace falta porque ya hemos definido un elemento nombre en alumno <!ELEMENT nombre (#PCDATA)>-->
 
 
 

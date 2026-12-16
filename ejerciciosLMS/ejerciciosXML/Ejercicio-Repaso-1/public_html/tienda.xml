@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <tienda xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="tienda.xsd">
+        <nombre>Pixel Store</nombre>
+        <producto referencia="P102">
+            <nombre>Teclado</nombre>
+            <tipo>periferico</tipo>
+            <stock>12</stock>
+            <precio>29.95</precio>
+            <etiqueta>oferta</etiqueta>
+        </producto>
+        <producto referencia="P205">
+            <nombre>Monitor</nombre>
+            <tipo>pantalla</tipo>
+            <stock>5</stock>
+            <precio>149.99</precio>
+        </producto>
+    </tienda>

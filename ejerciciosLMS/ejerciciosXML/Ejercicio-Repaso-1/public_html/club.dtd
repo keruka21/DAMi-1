@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!ELEMENT club (actividad+)>
+<!ELEMENT actividad (nombre, monitor+, duración)>
+<!ATTLIST actividad tipo(deportiva|cultural)#IMPLIED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT monitor (#PCDATA)>
+<!ELEMENT duración (#PCDATA)>
