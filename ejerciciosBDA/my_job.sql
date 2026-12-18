@@ -31,19 +31,20 @@ VALUES
 
 INSERT INTO employee (emp_no, Surname, position, dir, Start_date, salary, commission, Dept_no)
 VALUES
-     (7839, "REY", "President", NULL, '17/11/1991', 4100, NULL, 10),
-    (7369, "SANCHEZ", "Employee", 7902, '17/12/1990', 1040, NULL, 20),
-    (7499, "ARROYO", "Seller", 7698, '20/02/1990', 1500, 390, 30),
-    (7521, "SALA", "Seller", 7698, '22/02/1991', 1625, 650, 30),
-    (7566, "JIMENEZ", "Director", 7839, '02/04/1991', 2900, NULL, 20),
-    (7654, "MARTIN", "Seller", 7698, '29/09/1991', 1600, 1020, 30),
-    (7698, "NEGRO", "Director", 7839, '01/05/1991', 3005, NULL, 30),
-    (7782, "CEREZO", "Director", 7839, '09/06/1991', 2885, NULL, 10),
-    (7788, "GIL", "Analist", 7566, '09/11/1991', 3000, NULL, 20),
-    (7844, "TOVAR", "Seller", 7698, '08/09/1991', 1350, 0, 30),
-    (7876, "ALONSO", "Employee", 7788, '23/09/1991', 1430, NULL, 20),
-    (7900, "JIMENO", "Employee", 7698, '03/12/1991', 1335, NULL, 30),
-    (7902, "FERNANDEZ", "Analist", 7566, '03/12/1991', 3000, NULL, 20),
-    (7934, "MUÑOZ", "Employee", 7782, '23/01/1992', 1690, NULL, 10)
+    (7839, "REY", "President", NULL, '1991-11-17', 4100, NULL, 10),
+    (7566, "JIMENEZ", "Director", 7839, '1991-04-02', 2900, NULL, 20),
+    (7698, "NEGRO", "Director", 7839, '1991-05-01', 3005, NULL, 30),
+    (7782, "CEREZO", "Director", 7839, '1991-06-09', 2885, NULL, 10),
+    (7788, "GIL", "Analist", 7566, '1991-11-09', 3000, NULL, 20),
+    (7902, "FERNANDEZ", "Analist", 7566, '1991-12-03', 3000, NULL, 20),
+    (7369, "SANCHEZ", "Employee", 7902, '1990-12-17', 1040, NULL, 20),
+    (7499, "ARROYO", "Seller", 7698, '1990-02-20', 1500, 390, 30),
+    (7521, "SALA", "Seller", 7698, '1991-02-22', 1625, 650, 30),
+    (7654, "MARTIN", "Seller", 7698, '1991-09-29', 1600, 1020, 30),
+    (7844, "TOVAR", "Seller", 7698, '1991-09-08', 1350, 0, 30),
+    (7876, "ALONSO", "Employee", 7788, '1991-09-23', 1430, NULL, 20),
+    (7900, "JIMENO", "Employee", 7698, '1991-12-03', 1335, NULL, 30),
+    (7934, "MUÑOZ", "Employee", 7782, '1992-01-23', 1690, NULL, 10)
 ;
 
+SELECT * FROM employee;
